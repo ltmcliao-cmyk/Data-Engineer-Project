@@ -1,0 +1,129 @@
+# 資料工程師技術堆棧分類
+# 大小寫不敏感，包含常見變體和簡寫
+
+# 程式語言
+programming_languages:
+  - python
+  - sql
+  - scala
+  - java
+  - go
+  - r
+  - bash
+  - shell
+
+# 分散式計算框架
+distributed_frameworks:
+  - spark
+  - hadoop
+  - flink
+  - kafka
+  - beam
+  - presto
+  - trino
+  - dask
+
+# 數據處理工具
+data_processing:
+  - etl
+  - elt
+  - airflow
+  - prefect
+  - dagster
+  - luigi
+  - dbt
+  - great expectations
+
+# 數據存儲
+data_storage:
+  - data warehouse
+  - data lake
+  - data mart
+  - snowflake
+  - bigquery
+  - redshift
+  - synapse
+  - postgresql
+  - mysql
+  - sql server
+  - oracle
+  - mongodb
+  - cassandra
+  - redis
+  - elasticsearch
+  - hdfs
+  - s3
+  - gcs
+  - blob storage
+
+# 雲端平台
+cloud_platforms:
+  - aws
+  - gcp
+  - azure
+  - cloud
+
+# 容器與部署
+container_deployment:
+  - docker
+  - kubernetes
+  - terraform
+  - ansible
+  - git
+  - github
+  - gitlab
+  - ci/cd
+
+# 數據格式
+data_formats:
+  - parquet
+  - avro
+  - orc
+  - json
+  - csv
+
+# 數據建模與管理
+data_modeling_management:
+  - data modeling
+  - data governance
+  - data quality
+  - data lineage
+  - schema design
+  - dimensional modeling
+  - star schema
+  - snowflake schema
+
+# 監控與測試
+monitoring_testing:
+  - monitoring
+  - logging
+  - alerting
+  - unit testing
+  - integration testing
+
+# API與集成
+api_integration:
+  - rest api
+  - graphql
+  - airbyte
+  - fivetran
+  - kafka connect
+
+# 其他相關技術
+other_technologies:
+  - feature store
+  - data catalog
+  - metadata management
+  - pyspark
+  - spark sql
+  - window functions
+  - indexing
+  - query optimization
+  - shell script
+  - cron jobs
+  - cloud iam
+  - networking
+  - vpc
+  - load balancing
+  - machine learning
+  - mlops

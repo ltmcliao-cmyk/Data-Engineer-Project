@@ -1,0 +1,106 @@
+# 資料工程師職缺關鍵字分類
+# 大小寫不敏感，包含常見變體和簡寫
+
+# 職稱關鍵字（包含常見變體和簡寫）
+job_titles:
+  - 資料工程師
+  - 數據工程師
+  - data engineer
+  - de
+  - 資料平台工程師
+  - 數據平台工程師
+  - etl工程師
+  - bi工程師
+  - 商業智慧工程師
+  - 資料科學工程師
+  - 數據科學工程師
+  - 資料分析工程師
+  - 數據分析工程師
+  - 資料庫工程師
+  - 數據庫工程師
+  - data平台工程師
+  - 大數據工程師
+  - 雲端數據工程師
+
+# 工作職責關鍵字
+responsibilities:
+  - 資料管線
+  - 數據管線
+  - data pipeline
+  - etl
+  - elt
+  - 資料擷取
+  - 數據擷取
+  - data ingestion
+  - 資料處理
+  - 數據處理
+  - data processing
+  - 資料清洗
+  - 數據清洗
+  - data cleaning
+  - 資料轉換
+  - 數據轉換
+  - data transformation
+  - 資料倉儲
+  - 數據倉儲
+  - data warehouse
+  - 資料湖
+  - 數據湖
+  - data lake
+  - 資料建模
+  - 數據建模
+  - data modeling
+  - 資料品質
+  - 數據品質
+  - data quality
+  - 資料監控
+  - 數據監控
+  - data monitoring
+  - 資料治理
+  - 數據治理
+  - data governance
+
+# 技能關鍵字
+skills:
+  - sql
+  - python
+  - spark
+  - hadoop
+  - kafka
+  - airflow
+  - 分散式系統
+  - distributed system
+  - 大數據
+  - big data
+  - 雲端平台
+  - cloud platform
+  - 資料庫設計
+  - database design
+  - 查詢優化
+  - query optimization
+  - 資料結構
+  - data structure
+  - 演算法
+  - algorithm
+
+# 工具關鍵字
+tools:
+  - aws
+  - gcp
+  - azure
+  - docker
+  - kubernetes
+  - git
+  - jenkins
+  - tableau
+  - power bi
+  - looker
+  - snowflake
+  - redshift
+  - bigquery
+  - postgresql
+  - mysql
+  - sql server
+  - oracle
+  - mongodb
+  - redis
