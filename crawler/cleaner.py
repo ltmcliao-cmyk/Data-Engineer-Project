@@ -4,7 +4,7 @@ import logging
 from pathlib import Path
 from datetime import datetime
 from typing import List, Dict, Any, Optional
-from pydantic import BaseModel, Field, ValidationError
+from pydantic import BaseModel, Field
 
 # -----------------------------
 # 1️⃣ Schema (針對 BigQuery 優化)
@@ -29,6 +29,10 @@ class CleanedJob(BaseModel):
 # 2️⃣ Cleaner
 # -----------------------------
 class JobCleaner:
+    """
+    silver_jsonl = JobCleaner()
+    silver_jsonl.run(target_date = DATE)
+    """
     def __init__(self, data_root: str = "data"):
         # 這裡用 resolve().parent.parent 是為了確保從 crawler/ 執行也能跳回根目錄
         self.root = Path(__file__).resolve().parent.parent / data_root
@@ -39,24 +43,33 @@ class JobCleaner:
         self.logger = logging.getLogger(__name__)
 
     def _get_latest_date_dir(self) -> Path:
-        # 加上排序，確保拿到的真的是日期最大（最新）的那一個
         date_dirs = [d for d in self.raw_base.iterdir() if d.is_dir()]
         if not date_dirs:
             raise FileNotFoundError("Raw 資料夾內空空如也，沒東西可以洗喔！")
         return max(date_dirs, key=lambda x: x.name)
 
     def format_date(self, date_str: str) -> str:
-        """將 20260413 轉為 2026-04-13"""
+        
         if len(date_str) == 8:
             return f"{date_str[:4]}-{date_str[4:6]}-{date_str[6:]}"
         return date_str
 
     def parse_salary(self, val: Any) -> Optional[int]:
-        try:
-            val = int(val)
-            return val if val > 0 else None
-        except:
-            return None
+            try:
+                if val is None:
+                    return None
+                
+                val = int(val)
+            
+                if val <= 0:
+                    return None
+                if val == 9999999: 
+                    return None
+                if val >= 300000:           
+                    val = val // 12
+                return val
+            except:
+                return None
 
     def clean_text(self, text: str) -> str:
         if not text: return ""
@@ -66,23 +79,12 @@ class JobCleaner:
         return text.strip()
 
     def extract_jobs(self, raw_data: Any) -> List[Dict]:
-        """從原始數據提取職缺列表"""
-        if isinstance(raw_data, dict):
-            # 104 API 標準結構: data 直接包含職缺數組
+        if isinstance(raw_data,dict):
             data_content = raw_data.get("data")
-            if isinstance(data_content, list):
-                return data_content
-            # 備用結構: data -> list
-            if isinstance(data_content, dict):
-                job_list = data_content.get("list")
-                if isinstance(job_list, list):
-                    return job_list
-            # 萬一 scraper 存檔時已經是 list 部分
-            if "list" in raw_data and isinstance(raw_data["list"], list):
-                return raw_data["list"]
-        elif isinstance(raw_data, list):
-            return raw_data
-        return []
+        else:
+            data_content = []
+        
+        return data_content
 
     def clean_item(self, raw_job: Dict[str, Any]) -> Optional[CleanedJob]:
         try:
@@ -117,8 +119,8 @@ class JobCleaner:
             self.logger.warning(f"⚠️ 跳過職缺 {raw_job.get('jobNo')}: {e}")
             return None
 
-    def run(self, specific_date: str = None):
-        target_dir = self.raw_base / specific_date if specific_date else self._get_latest_date_dir()
+    def run(self, target_date: str = None):
+        target_dir = self.raw_base / target_date if target_date else self._get_latest_date_dir()
         date_str = target_dir.name
 
         # 輸出到 2_silver/日期/日期.jsonl
@@ -148,7 +150,6 @@ class JobCleaner:
 
                     cleaned = self.clean_item(job)
                     if cleaned:
-                        # model_dump() 是 Pydantic v2 的寫法，非常標準
                         f_out.write(json.dumps(cleaned.model_dump(), ensure_ascii=False) + "\n")
                         seen_ids.add(jid)
                         count += 1

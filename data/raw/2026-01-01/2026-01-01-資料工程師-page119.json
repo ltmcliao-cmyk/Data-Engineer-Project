@@ -1,0 +1,2666 @@
+{
+  "data": [
+    {
+      "appearDate": "20260414",
+      "applyCnt": 5,
+      "coIndustry": 1001005003,
+      "coIndustryDesc": "其他電子零組件相關業",
+      "custName": "鴻達電能科技股份有限公司",
+      "custNo": "53685706000",
+      "description": "的議價、規格檢視、安裝\n4. 導入ERP之協助，以及後續雙方工程師的翻譯(解釋成非技術人員可懂的語言)\n\n",
+      "descSnippet": "的議價、規格檢視、安裝\n4. 導入ERP之協助，以及後續雙方[[[工程師]]]的翻譯(解釋成非技術人員可懂的語言)\n\n",
+      "mrtDist": 0,
+      "jobAddress": "寶中路88號5樓",
+      "jobAddrNo": 6001002011,
+      "jobAddrNoDesc": "新北市新店區",
+      "jobName": "MIS專員",
+      "jobNameSnippet": "MIS專員",
+      "jobNo": "12688127",
+      "jobRo": 1,
+      "jobType": 0,
+      "lat": 24.9803714,
+      "lon": 121.5485531,
+      "link": {
+        "job": "https://www.104.com.tw/job/7jy7z",
+        "cust": "https://www.104.com.tw/company/onv2zv4",
+        "applyAnalyze": "https://www.104.com.tw/jobs/apply/analysis/7jy7z?channel=104rpt"
+      },
+      "major": [],
+      "mrt": "",
+      "mrtDesc": "",
+      "optionEdu": [
+        4
+      ],
+      "period": 0,
+      "remoteWorkType": 0,
+      "s10": 50,
+      "salaryHigh": 9999999,
+      "salaryLow": 42000,
+      "tags": {
+        "wf2": {
+          "desc": "",
+          "param": "wf2"
+        },
+        "wf10": {
+          "desc": "",
+          "param": "wf10"
+        },
+        "wf3": {
+          "desc": "",
+          "param": "wf3"
+        },
+        "wf29": {
+          "desc": "",
+          "param": "wf29"
+        },
+        "wf1": {
+          "desc": "",
+          "param": "wf1"
+        }
+      },
+      "s9": [
+        1
+      ],
+      "s5": 0,
+      "d3": "09:00-18:00(前後彈性30分鐘)",
+      "hrBehaviorPR": 0.821469467774634,
+      "jobCat": [
+        2007002007,
+        2007002005,
+        2007002001
+      ],
+      "labels": [
+        "c@wf2",
+        "college@student_invited",
+        "association@j00008_001",
+        "c@graduates_welcome",
+        "c@wf10",
+        "association@j00006",
+        "c@wf3",
+        "association@j00008_002",
+        "c@wf29",
+        "c@wf1",
+        "45plus@45invited"
+      ],
+      "languageRequirements": [
+        {
+          "language": 1,
+          "ability": {
+            "listening": 4,
+            "speaking": 4,
+            "reading": 8,
+            "writing": 4
+          }
+        }
+      ],
+      "acceptRole": [
+        2
+      ],
+      "employeeCount": 50,
+      "pcSkills": [
+        {
+          "code": "12001008003",
+          "description": "Excel"
+        },
+        {
+          "code": "12001008012",
+          "description": "PowerPoint"
+        },
+        {
+          "code": "12001008016",
+          "description": "Word"
+        }
+      ],
+      "pddScore": 0.0014589475,
+      "isSave": null,
+      "interactionRecord": {
+        "lastProcessedResumeAtTime": 1776227163,
+        "lastCustReplyTimestamp": 1776232578,
+        "nowTimestamp": 1776258070
+      },
+      "isApplied": null,
+      "applyDate": null,
+      "userApplyCount": null
+    },
+    {
+      "appearDate": "20260408",
+      "applyCnt": 5,
+      "coIndustry": 1011002001,
+      "coIndustryDesc": "空調水機電工程業",
+      "custName": "星聯工程科技有限公司",
+      "custNo": "130000000253292",
+      "description": "協調與會議記錄\n6.管理現場材料進出、進度回報、竣工資料彙整\n7.協助測試控制系統（如 PLC／HMI／機電介面）\n8.處理施工現場突發狀。\n\n【任職條件】\n1.專科以上畢業，電機、機電、建築相關科系佳。\n2.具備至少 2 年以上工程現場施工管理經",
+      "descSnippet": "協調與會議記錄\n6.管理現場材料進出、進度回報、竣工[[[資料]]]彙整\n7.協助測試控制系統（如 PLC／HMI／機電介面）\n8.處理施工現場突發狀。\n\n【任職條件】\n1.專科以上畢業，電機、機電、建築相關科系佳。\n2.具備至少 2 年以上[[[工程]]]現場施工管理經",
+      "mrtDist": 0.5,
+      "jobAddress": "中山二路505號12樓",
+      "jobAddrNo": 6001016002,
+      "jobAddrNoDesc": "高雄市前金區",
+      "jobName": "現場專案工程師",
+      "jobNameSnippet": "現場專案[[[工程師]]]",
+      "jobNo": "14665816",
+      "jobRo": 1,
+      "jobType": 0,
+      "lat": 22.6201219,
+      "lon": 120.3018754,
+      "link": {
+        "job": "https://www.104.com.tw/job/8qc7s",
+        "cust": "https://www.104.com.tw/company/1a2x6bner0",
+        "applyAnalyze": "https://www.104.com.tw/jobs/apply/analysis/8qc7s?channel=104rpt"
+      },
+      "major": [
+        "機械維護相關",
+        "冷凍空調相關",
+        "其他工程相關"
+      ],
+      "mrt": "99004001008",
+      "mrtDesc": "捷運中央公園站",
+      "optionEdu": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "period": 3,
+      "remoteWorkType": 0,
+      "s10": 50,
+      "salaryHigh": 88000,
+      "salaryLow": 35000,
+      "tags": {
+        "wf31": {
+          "desc": "",
+          "param": "wf31"
+        },
+        "wf3": {
+          "desc": "",
+          "param": "wf3"
+        },
+        "wf4": {
+          "desc": "",
+          "param": "wf4"
+        },
+        "wf29": {
+          "desc": "",
+          "param": "wf29"
+        },
+        "wf2": {
+          "desc": "",
+          "param": "wf2"
+        },
+        "wf17": {
+          "desc": "",
+          "param": "wf17"
+        },
+        "wf1": {
+          "desc": "",
+          "param": "wf1"
+        },
+        "wf7": {
+          "desc": "",
+          "param": "wf7"
+        },
+        "landmark": {
+          "desc": "距捷運中央公園站約500公尺"
+        }
+      },
+      "s9": [
+        1
+      ],
+      "s5": 0,
+      "d3": "",
+      "hrBehaviorPR": 0.7081760866175062,
+      "jobCat": [
+        2012002002,
+        2005003003
+      ],
+      "labels": [
+        "c@wf31",
+        "indexjob@index_new24",
+        "indexjob@index_wf4",
+        "c@wf3",
+        "c@wf4",
+        "c@wf29",
+        "c@wf2",
+        "c@wf17",
+        "c@wf1",
+        "c@wf7"
+      ],
+      "languageRequirements": [],
+      "acceptRole": [],
+      "employeeCount": 6,
+      "pcSkills": [
+        {
+          "code": "12002003001",
+          "description": "AutoCAD"
+        },
+        {
+          "code": "12001008003",
+          "description": "Excel"
+        },
+        {
+          "code": "12001008016",
+          "description": "Word"
+        },
+        {
+          "code": "12001008001",
+          "description": "Adobe Acrobat"
+        }
+      ],
+      "pddScore": 0.0014580793,
+      "isSave": null,
+      "interactionRecord": {
+        "lastProcessedResumeAtTime": 1776228276,
+        "lastCustReplyTimestamp": 1775781162,
+        "nowTimestamp": 1776258070
+      },
+      "isApplied": null,
+      "applyDate": null,
+      "userApplyCount": null
+    },
+    {
+      "appearDate": "20260415",
+      "applyCnt": 10,
+      "coIndustry": 1011002002,
+      "coIndustryDesc": "建物裝修及裝潢業",
+      "custName": "弘禾室內裝修工程有限公司",
+      "custNo": "97153918000",
+      "description": "日常表格填寫（如施工日誌，自主檢查表等）、報工、收發公文、行政事務、資料登打、建檔、相片整理、工程師助理、跑業主送文件、包商請款作業、現場丈量數量及工程文書資料彚整建檔等等。\n工作地點:高雄市,依工地位置分派 歡迎 所有求職者\n",
+      "descSnippet": "日常表格填寫（如施工日誌，自主檢查表等）、報工、收發公文、行政事務、[[[資料]]]登打、建檔、相片整理、[[[工程師]]]助理、跑業主送文件、包商請款作業、現場丈量數量及[[[工程]]]文書[[[資料]]]彚整建檔等等。\n工作地點:高雄市,依工地位置分派 歡迎 所有求職者\n",
+      "mrtDist": 0.31,
+      "jobAddress": "寶安里大順二路6之2號",
+      "jobAddrNo": 6001016008,
+      "jobAddrNoDesc": "高雄市三民區",
+      "jobName": "工務助理+採購人員",
+      "jobNameSnippet": "工務助理+採購人員",
+      "jobNo": "13647757",
+      "jobRo": 1,
+      "jobType": 0,
+      "lat": 22.639593,
+      "lon": 120.3280796,
+      "link": {
+        "job": "https://www.104.com.tw/job/84iod",
+        "cust": "https://www.104.com.tw/company/18mqxmwg",
+        "applyAnalyze": "https://www.104.com.tw/jobs/apply/analysis/84iod?channel=104rpt"
+      },
+      "major": [
+        "建築相關",
+        "土木工程相關"
+      ],
+      "mrt": "99004003031",
+      "mrtDesc": "輕軌科工館站",
+      "optionEdu": [
+        2,
+        3,
+        4
+      ],
+      "period": 0,
+      "remoteWorkType": 0,
+      "s10": 50,
+      "salaryHigh": 42000,
+      "salaryLow": 38000,
+      "tags": {
+        "wf2": {
+          "desc": "",
+          "param": "wf2"
+        },
+        "wf1": {
+          "desc": "",
+          "param": "wf1"
+        },
+        "wf7": {
+          "desc": "",
+          "param": "wf7"
+        },
+        "wf10": {
+          "desc": "",
+          "param": "wf10"
+        },
+        "landmark": {
+          "desc": "距輕軌科工館站約310公尺"
+        }
+      },
+      "s9": [
+        1
+      ],
+      "s5": 0,
+      "d3": "",
+      "hrBehaviorPR": 0.9248824826787265,
+      "jobCat": [
+        2012001010
+      ],
+      "labels": [
+        "c@wf2",
+        "c@wf1",
+        "c@wf7",
+        "c@wf10"
+      ],
+      "languageRequirements": [],
+      "acceptRole": [],
+      "employeeCount": 7,
+      "pcSkills": [
+        {
+          "code": "12001008003",
+          "description": "Excel"
+        },
+        {
+          "code": "12001008016",
+          "description": "Word"
+        },
+        {
+          "code": "12002003001",
+          "description": "AutoCAD"
+        }
+      ],
+      "pddScore": 0.0014571863,
+      "isSave": null,
+      "interactionRecord": {
+        "lastProcessedResumeAtTime": 1776240705,
+        "lastCustReplyTimestamp": 1775784297,
+        "nowTimestamp": 1776258070
+      },
+      "isApplied": null,
+      "applyDate": null,
+      "userApplyCount": null
+    },
+    {
+      "appearDate": "20260414",
+      "applyCnt": 6,
+      "coIndustry": 1001001002,
+      "coIndustryDesc": "電腦軟體服務業",
+      "custName": "宇見智能科技股份有限公司",
+      "custNo": "130000000232762",
+      "description": "我們正在尋找一位熟悉 3D 工具與遊戲引擎開發的工程師，能夠在 NVIDIA Omniverse 平台上從 0→1 建構 Application 與 Extension。你將與數位孿生（Digital Twin）、AI、產品與 3D 團隊密切合作",
+      "descSnippet": "我們正在尋找一位熟悉 3D 工具與遊戲引擎開發的[[[工程師]]]，能夠在 NVIDIA Omniverse 平台上從 0→1 建構 Application 與 Extension。你將與數位孿生（Digital Twin）、AI、產品與 3D 團隊密切合作",
+      "mrtDist": 0,
+      "jobAddress": "重陽路196號",
+      "jobAddrNo": 6001001011,
+      "jobAddrNoDesc": "台北市南港區",
+      "jobName": "Omniverse Software Engineer（Application / Extension Developer） Omniverse 軟體工程師",
+      "jobNameSnippet": "Omniverse Software Engineer（Application / Extension Developer） Omniverse 軟體[[[工程師]]]",
+      "jobNo": "14945926",
+      "jobRo": 1,
+      "jobType": 0,
+      "lat": 25.0574194,
+      "lon": 121.6028118,
+      "link": {
+        "job": "https://www.104.com.tw/job/8wccm",
+        "cust": "https://www.104.com.tw/company/1a2x6bmywq",
+        "applyAnalyze": "https://www.104.com.tw/jobs/apply/analysis/8wccm?channel=104rpt"
+      },
+      "major": [],
+      "mrt": "",
+      "mrtDesc": "",
+      "optionEdu": [
+        4,
+        5,
+        6
+      ],
+      "period": 4,
+      "remoteWorkType": 2,
+      "s10": 60,
+      "salaryHigh": 2000000,
+      "salaryLow": 1100000,
+      "tags": {
+        "remote": {
+          "desc": "遠端工作"
+        },
+        "wf2": {
+          "desc": "",
+          "param": "wf2"
+        },
+        "wf7": {
+          "desc": "",
+          "param": "wf7"
+        },
+        "wf4": {
+          "desc": "",
+          "param": "wf4"
+        }
+      },
+      "s9": [
+        1
+      ],
+      "s5": 0,
+      "d3": "",
+      "hrBehaviorPR": 0.1894379218927529,
+      "jobCat": [
+        2007001017,
+        2007001004
+      ],
+      "labels": [
+        "c@new_company_job",
+        "indexjob@index_new9",
+        "c@wf2",
+        "indexjob@index_new1",
+        "indexjob@index_new3",
+        "c@wf7",
+        "indexjob@index_new_company_job",
+        "indexjob@index_wf4",
+        "c@wf4",
+        "indexjob@index_new28"
+      ],
+      "languageRequirements": [
+        {
+          "language": 1,
+          "ability": {
+            "listening": 8,
+            "speaking": 8,
+            "reading": 2,
+            "writing": 2
+          }
+        }
+      ],
+      "acceptRole": [],
+      "employeeCount": 35,
+      "pcSkills": [
+        {
+          "code": "12001003045",
+          "description": "Python"
+        },
+        {
+          "code": "12001003010",
+          "description": "C++"
+        }
+      ],
+      "pddScore": 0.0014569295,
+      "isSave": null,
+      "interactionRecord": {
+        "lastProcessedResumeAtTime": 1776158095,
+        "lastCustReplyTimestamp": 1770954722,
+        "nowTimestamp": 1776258070
+      },
+      "isApplied": null,
+      "applyDate": null,
+      "userApplyCount": null
+    },
+    {
+      "appearDate": "20260323",
+      "applyCnt": 1,
+      "coIndustry": 1001006003,
+      "coIndustryDesc": "其他半導體相關業",
+      "custName": "和濚科技有限公司",
+      "custNo": "130000000248979",
+      "description": "【工程繪圖工程師】熱情邀請您的加入！  \n\n您對繪圖有興趣，對於解決問題充滿熱情，並且樂於挑戰多元工程設計嗎？來加入我們的技術團隊吧！我們正尋找一位細心又有團隊精神的夥伴，一起繪出創新工程的第一筆！\n\n一、你的任務：  \n-繪製設備工程之水、氣、",
+      "descSnippet": "【[[[工程]]]繪圖[[[工程師]]]】熱情邀請您的加入！  \n\n您對繪圖有興趣，對於解決問題充滿熱情，並且樂於挑戰多元[[[工程]]]設計嗎？來加入我們的技術團隊吧！我們正尋找一位細心又有團隊精神的夥伴，一起繪出創新[[[工程]]]的第一筆！\n\n一、你的任務：  \n-繪製設備[[[工程]]]之水、氣、",
+      "mrtDist": 0,
+      "jobAddress": "工五路192巷5號2樓",
+      "jobAddrNo": 6001005003,
+      "jobAddrNoDesc": "桃園市龍潭區",
+      "jobName": "工程繪圖工程師",
+      "jobNameSnippet": "[[[工程]]]繪圖[[[工程師]]]",
+      "jobNo": "14653471",
+      "jobRo": 1,
+      "jobType": 0,
+      "lat": 24.8892058,
+      "lon": 121.206914,
+      "link": {
+        "job": "https://www.104.com.tw/job/8q2ov",
+        "cust": "https://www.104.com.tw/company/1a2x6bnbf7",
+        "applyAnalyze": "https://www.104.com.tw/jobs/apply/analysis/8q2ov?channel=104rpt"
+      },
+      "major": [
+        "環境工程相關",
+        "工業工程相關",
+        "機械工程相關"
+      ],
+      "mrt": "",
+      "mrtDesc": "",
+      "optionEdu": [
+        3,
+        4,
+        5
+      ],
+      "period": 0,
+      "remoteWorkType": 0,
+      "s10": 10,
+      "salaryHigh": 0,
+      "salaryLow": 0,
+      "tags": {
+        "wf12": {
+          "desc": "",
+          "param": "wf12"
+        },
+        "wf26": {
+          "desc": "",
+          "param": "wf26"
+        },
+        "wf10": {
+          "desc": "",
+          "param": "wf10"
+        },
+        "wf3": {
+          "desc": "",
+          "param": "wf3"
+        },
+        "wf2": {
+          "desc": "",
+          "param": "wf2"
+        },
+        "wf1": {
+          "desc": "",
+          "param": "wf1"
+        },
+        "wf29": {
+          "desc": "",
+          "param": "wf29"
+        }
+      },
+      "s9": [
+        1
+      ],
+      "s5": 0,
+      "d3": "",
+      "hrBehaviorPR": 0.4860293626216945,
+      "jobCat": [
+        2012003001,
+        2012003003,
+        2012003004
+      ],
+      "labels": [
+        "45plus@45invited",
+        "c@wf12",
+        "c@wf26",
+        "c@wf10",
+        "association@j00008_002",
+        "c@graduates_welcome",
+        "c@wf3",
+        "c@wf2",
+        "indexjob@index_wf12",
+        "c@wf1",
+        "c@wf29",
+        "association@j00006"
+      ],
+      "languageRequirements": [
+        {
+          "language": 1,
+          "ability": {
+            "listening": 4,
+            "speaking": 4,
+            "reading": 4,
+            "writing": 4
+          }
+        }
+      ],
+      "acceptRole": [
+        2,
+        64
+      ],
+      "employeeCount": 6,
+      "pcSkills": [
+        {
+          "code": "12002003003",
+          "description": "AutoCad 3D"
+        },
+        {
+          "code": "12002003002",
+          "description": "AutoCad 2D"
+        },
+        {
+          "code": "12002003001",
+          "description": "AutoCAD"
+        }
+      ],
+      "pddScore": 0.0014557,
+      "isSave": null,
+      "interactionRecord": {
+        "lastProcessedResumeAtTime": 1776145820,
+        "lastCustReplyTimestamp": 1775541474,
+        "nowTimestamp": 1776258070
+      },
+      "isApplied": null,
+      "applyDate": null,
+      "userApplyCount": null
+    },
+    {
+      "appearDate": "20260414",
+      "applyCnt": 2,
+      "coIndustry": 1001001002,
+      "coIndustryDesc": "電腦軟體服務業",
+      "custName": "璜楓智能有限公司",
+      "custNo": "130000000260318",
+      "description": "品牌網站聊天視窗等多個訊息渠道，並搭載各家 LLM 與向量資料庫，讓品牌能用更智慧、更即時的方式與客戶互動。\n\n如果你是一位熱愛技術、追求效率，而且期待參與產品快速成長過程的工程師，這裡會是你能自由發揮與高速進化的地方。\n\n職位概述\n\n我們正在尋找",
+      "descSnippet": "品牌網站聊天視窗等多個訊息渠道，並搭載各家 LLM 與向量[[[資料]]]庫，讓品牌能用更智慧、更即時的方式與客戶互動。\n\n如果你是一位熱愛技術、追求效率，而且期待參與產品快速成長過程的[[[工程師]]]，這裡會是你能自由發揮與高速進化的地方。\n\n職位概述\n\n我們正在尋找",
+      "mrtDist": 0.05,
+      "jobAddress": "文心路一段73號14樓之一",
+      "jobAddrNo": 6001008008,
+      "jobAddrNoDesc": "台中市南屯區",
+      "jobName": "智能客服系統全端工程師",
+      "jobNameSnippet": "智能客服系統全端[[[工程師]]]",
+      "jobNo": "14934392",
+      "jobRo": 1,
+      "jobType": 0,
+      "lat": 24.1400628,
+      "lon": 120.6467938,
+      "link": {
+        "job": "https://www.104.com.tw/job/8w3g8",
+        "cust": "https://www.104.com.tw/company/1a2x6bnk66",
+        "applyAnalyze": "https://www.104.com.tw/jobs/apply/analysis/8w3g8?channel=104rpt"
+      },
+      "major": [],
+      "mrt": "99003001012",
+      "mrtDesc": "捷運南屯站",
+      "optionEdu": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "period": 3,
+      "remoteWorkType": 2,
+      "s10": 50,
+      "salaryHigh": 50000,
+      "salaryLow": 40000,
+      "tags": {
+        "remote": {
+          "desc": "遠端工作"
+        },
+        "wf26": {
+          "desc": "",
+          "param": "wf26"
+        },
+        "wf4": {
+          "desc": "",
+          "param": "wf4"
+        },
+        "wf17": {
+          "desc": "",
+          "param": "wf17"
+        },
+        "wf9": {
+          "desc": "",
+          "param": "wf9"
+        },
+        "wf3": {
+          "desc": "",
+          "param": "wf3"
+        },
+        "wf8": {
+          "desc": "",
+          "param": "wf8"
+        },
+        "wf1": {
+          "desc": "",
+          "param": "wf1"
+        },
+        "wf7": {
+          "desc": "",
+          "param": "wf7"
+        },
+        "wf29": {
+          "desc": "",
+          "param": "wf29"
+        },
+        "wf2": {
+          "desc": "",
+          "param": "wf2"
+        },
+        "wf30": {
+          "desc": "",
+          "param": "wf30"
+        },
+        "landmark": {
+          "desc": "距捷運南屯站約50公尺"
+        }
+      },
+      "s9": [
+        1
+      ],
+      "s5": 0,
+      "d3": "",
+      "hrBehaviorPR": 0.38359881480161295,
+      "jobCat": [
+        2007001016,
+        2007001017,
+        2007001004
+      ],
+      "labels": [
+        "senior@senior_job_H",
+        "c@wf26",
+        "foreigners@jbs_invite_cant_speak_chinese",
+        "c@wf4",
+        "association@j00004",
+        "foreigners@foreigners_tick",
+        "c@wf17",
+        "indexjob@index_wf8",
+        "foreigners@overseasStudents_tick",
+        "association@j00008_002",
+        "c@wf9",
+        "indexjob@index_new3",
+        "c@wf3",
+        "c@wf8",
+        "c@rdss_welcome",
+        "c@wf1",
+        "c@graduates_welcome",
+        "c@wf7",
+        "c@wf29",
+        "c@wf2",
+        "indexjob@index_wf4",
+        "association@j00008_003",
+        "c@wf30"
+      ],
+      "languageRequirements": [],
+      "acceptRole": [
+        2,
+        16,
+        32,
+        64,
+        2048,
+        32768,
+        65536,
+        131072
+      ],
+      "employeeCount": 3,
+      "pcSkills": [
+        {
+          "code": "12001006034",
+          "description": "Node.js"
+        },
+        {
+          "code": "12001004039",
+          "description": "PostgreSQL"
+        },
+        {
+          "code": "12001002018",
+          "description": "Git"
+        }
+      ],
+      "pddScore": 0.0014551367,
+      "isSave": null,
+      "interactionRecord": {
+        "lastProcessedResumeAtTime": 1776197347,
+        "lastCustReplyTimestamp": null,
+        "nowTimestamp": 1776258070
+      },
+      "isApplied": null,
+      "applyDate": null,
+      "userApplyCount": null
+    },
+    {
+      "appearDate": "20260413",
+      "applyCnt": 4,
+      "coIndustry": 1002015002,
+      "coIndustryDesc": "醫療器材製造業",
+      "custName": "貝克西弗股份有限公司",
+      "custNo": "84938831000",
+      "description": "您將是我們自動化設備的「大腦」開發者。我們需要熟悉 C# WinForms 的軟體工程師，負責開發穩定、易用的上位機控制軟體，與硬體團隊緊密合作，從軟體設計、整合測試到客戶端導入，完整參與產品開發過程，將複雜的機電控制化為流暢的軟體操作體驗。",
+      "descSnippet": "您將是我們自動化設備的「大腦」開發者。我們需要熟悉 C# WinForms 的軟體[[[工程師]]]，負責開發穩定、易用的上位機控制軟體，與硬體團隊緊密合作，從軟體設計、整合測試到客戶端導入，完整參與產品開發過程，將複雜的機電控制化為流暢的軟體操作體驗。",
+      "mrtDist": 0,
+      "jobAddress": "五工五路",
+      "jobAddrNo": 6001002021,
+      "jobAddrNoDesc": "新北市新莊區",
+      "jobName": "軟體工程師",
+      "jobNameSnippet": "軟體[[[工程師]]]",
+      "jobNo": "14773774",
+      "jobRo": 1,
+      "jobType": 0,
+      "lat": 25.0635874,
+      "lon": 121.4544462,
+      "link": {
+        "job": "https://www.104.com.tw/job/8snim",
+        "cust": "https://www.104.com.tw/company/130qdxg8",
+        "applyAnalyze": "https://www.104.com.tw/jobs/apply/analysis/8snim?channel=104rpt"
+      },
+      "major": [
+        "資訊工程相關",
+        "電機電子工程相關"
+      ],
+      "mrt": "",
+      "mrtDesc": "",
+      "optionEdu": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "period": 2,
+      "remoteWorkType": 0,
+      "s10": 10,
+      "salaryHigh": 0,
+      "salaryLow": 0,
+      "tags": {
+        "wf1": {
+          "desc": "",
+          "param": "wf1"
+        },
+        "wf4": {
+          "desc": "",
+          "param": "wf4"
+        },
+        "wf3": {
+          "desc": "",
+          "param": "wf3"
+        },
+        "wf7": {
+          "desc": "",
+          "param": "wf7"
+        },
+        "wf2": {
+          "desc": "",
+          "param": "wf2"
+        }
+      },
+      "s9": [
+        1
+      ],
+      "s5": 0,
+      "d3": "",
+      "hrBehaviorPR": 0.6196760754784236,
+      "jobCat": [
+        2007001004,
+        2007001006,
+        2007001003
+      ],
+      "labels": [
+        "c@wf1",
+        "c@wf4",
+        "c@wf3",
+        "c@wf7",
+        "c@wf2",
+        "association@j00008_002",
+        "c@graduates_welcome",
+        "foreigners@fc_emp5m_jbs",
+        "foreigners@overseasStudents_tick",
+        "association@j00004",
+        "indexjob@index_wf4"
+      ],
+      "languageRequirements": [],
+      "acceptRole": [
+        2,
+        64,
+        2048,
+        65536,
+        131072
+      ],
+      "employeeCount": 100,
+      "pcSkills": [
+        {
+          "code": "12001003069",
+          "description": "WinForm"
+        },
+        {
+          "code": "12001007071",
+          "description": "TCP/IP"
+        },
+        {
+          "code": "12001003009",
+          "description": "C#"
+        },
+        {
+          "code": "12004001027",
+          "description": "PLC"
+        }
+      ],
+      "pddScore": 0.0014545483,
+      "isSave": null,
+      "interactionRecord": {
+        "lastProcessedResumeAtTime": 1776187206,
+        "lastCustReplyTimestamp": null,
+        "nowTimestamp": 1776258070
+      },
+      "isApplied": null,
+      "applyDate": null,
+      "userApplyCount": null
+    },
+    {
+      "appearDate": "20260319",
+      "applyCnt": 0,
+      "coIndustry": 1001001002,
+      "coIndustryDesc": "電腦軟體服務業",
+      "custName": "邦捷股份有限公司",
+      "custNo": "130000000258184",
+      "description": "拍照紀錄現場狀況\n按照總部工程師的指示進行指定操作\n協助完成資料更新、後台設定調整（如票價、航班資訊）\n\n3. 現場服務與旅客協助\n引導旅客使用自助售票與取票設備\n\n4. 配合設備廠商進行檢查\n協助外部技術廠商更換零件或測試設備\n\n5. 日誌與作業",
+      "descSnippet": "拍照紀錄現場狀況\n按照總部[[[工程師]]]的指示進行指定操作\n協助完成[[[資料]]]更新、後台設定調整（如票價、航班資訊）\n\n3. 現場服務與旅客協助\n引導旅客使用自助售票與取票設備\n\n4. 配合設備廠商進行檢查\n協助外部技術廠商更換零件或測試設備\n\n5. 日誌與作業",
+      "mrtDist": 0,
+      "jobAddress": "水頭新港務大樓",
+      "jobAddrNo": 6001022004,
+      "jobAddrNoDesc": "金門縣金城鎮",
+      "jobName": "駐點維護人員",
+      "jobNameSnippet": "駐點維護人員",
+      "jobNo": "14935791",
+      "jobRo": 1,
+      "jobType": 0,
+      "lat": 24.4094809,
+      "lon": 118.299865,
+      "link": {
+        "job": "https://www.104.com.tw/job/8w4j3",
+        "cust": "https://www.104.com.tw/company/1a2x6bniiw",
+        "applyAnalyze": "https://www.104.com.tw/jobs/apply/analysis/8w4j3?channel=104rpt"
+      },
+      "major": [],
+      "mrt": "",
+      "mrtDesc": "",
+      "optionEdu": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "period": 0,
+      "remoteWorkType": 0,
+      "s10": 50,
+      "salaryHigh": 35000,
+      "salaryLow": 30000,
+      "tags": {
+        "wf10": {
+          "desc": "",
+          "param": "wf10"
+        },
+        "wf4": {
+          "desc": "",
+          "param": "wf4"
+        },
+        "wf2": {
+          "desc": "",
+          "param": "wf2"
+        },
+        "wf9": {
+          "desc": "",
+          "param": "wf9"
+        },
+        "wf7": {
+          "desc": "",
+          "param": "wf7"
+        },
+        "wf31": {
+          "desc": "",
+          "param": "wf31"
+        },
+        "wf3": {
+          "desc": "",
+          "param": "wf3"
+        },
+        "wf1": {
+          "desc": "",
+          "param": "wf1"
+        }
+      },
+      "s9": [
+        1
+      ],
+      "s5": 0,
+      "d3": "",
+      "hrBehaviorPR": 0.03273108026822911,
+      "jobCat": [
+        2010002005,
+        2010002017
+      ],
+      "labels": [
+        "c@wf10",
+        "association@j00008_003",
+        "c@wf4",
+        "c@wf2",
+        "c@wf9",
+        "c@wf7",
+        "indexjob@index_wf4",
+        "c@graduates_welcome",
+        "association@j00008_002",
+        "c@wf31",
+        "c@wf3",
+        "c@rdss_welcome",
+        "c@wf1"
+      ],
+      "languageRequirements": [
+        {
+          "language": 18,
+          "ability": {
+            "listening": 2,
+            "speaking": 2,
+            "reading": 2,
+            "writing": 2
+          }
+        }
+      ],
+      "acceptRole": [
+        2,
+        4,
+        8,
+        16
+      ],
+      "employeeCount": 15,
+      "pcSkills": [
+        {
+          "code": "12001001046",
+          "description": "Windows 10"
+        },
+        {
+          "code": "12001008012",
+          "description": "PowerPoint"
+        },
+        {
+          "code": "12001008016",
+          "description": "Word"
+        },
+        {
+          "code": "12001008035",
+          "description": "Line"
+        },
+        {
+          "code": "12001008003",
+          "description": "Excel"
+        }
+      ],
+      "pddScore": 0.001454043,
+      "isSave": null,
+      "interactionRecord": {
+        "lastProcessedResumeAtTime": null,
+        "lastCustReplyTimestamp": null,
+        "nowTimestamp": 1776258070
+      },
+      "isApplied": null,
+      "applyDate": null,
+      "userApplyCount": null
+    },
+    {
+      "appearDate": "20260413",
+      "applyCnt": 1,
+      "coIndustry": 1002012001,
+      "coIndustryDesc": "自動控制相關業",
+      "custName": "承旺機電工程有限公司",
+      "custNo": "130000000169937",
+      "description": "在無塵室內協助日本工程師與現場人員溝通\n工作內容如下\n1.公司會議及即時口譯。 \n2.依據需求，協助進行資料或文件書信手順書翻譯。 \n3.協助主管現場口譯與溝通協調。 \n4.跟日本總公司做對應,主管交辦事項 其他文書作成和管理 (會議記錄, 文書",
+      "descSnippet": "在無塵室內協助日本[[[工程師]]]與現場人員溝通\n工作內容如下\n1.公司會議及即時口譯。 \n2.依據需求，協助進行[[[資料]]]或文件書信手順書翻譯。 \n3.協助主管現場口譯與溝通協調。 \n4.跟日本總公司做對應,主管交辦事項 其他文書作成和管理 (會議記錄, 文書",
+      "mrtDist": 0,
+      "jobAddress": "",
+      "jobAddrNo": 6001014036,
+      "jobAddrNoDesc": "台南市新市區",
+      "jobName": "日文 翻譯",
+      "jobNameSnippet": "日文 翻譯",
+      "jobNo": "14818381",
+      "jobRo": 1,
+      "jobType": 0,
+      "lat": 23.0780281,
+      "lon": 120.2919179,
+      "link": {
+        "job": "https://www.104.com.tw/job/8tlxp",
+        "cust": "https://www.104.com.tw/company/1a2x6blmfl",
+        "applyAnalyze": "https://www.104.com.tw/jobs/apply/analysis/8tlxp?channel=104rpt"
+      },
+      "major": [],
+      "mrt": "",
+      "mrtDesc": "",
+      "optionEdu": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "period": 2,
+      "remoteWorkType": 0,
+      "s10": 50,
+      "salaryHigh": 9999999,
+      "salaryLow": 40000,
+      "tags": {
+        "wf2": {
+          "desc": "",
+          "param": "wf2"
+        },
+        "wf10": {
+          "desc": "",
+          "param": "wf10"
+        },
+        "wf20": {
+          "desc": "",
+          "param": "wf20"
+        },
+        "wf17": {
+          "desc": "",
+          "param": "wf17"
+        },
+        "wf32": {
+          "desc": "",
+          "param": "wf32"
+        },
+        "wf1": {
+          "desc": "",
+          "param": "wf1"
+        },
+        "wf7": {
+          "desc": "",
+          "param": "wf7"
+        },
+        "wf9": {
+          "desc": "",
+          "param": "wf9"
+        }
+      },
+      "s9": [
+        1
+      ],
+      "s5": 0,
+      "d3": "",
+      "hrBehaviorPR": 0.332158531423352,
+      "jobCat": [
+        2014001003
+      ],
+      "labels": [
+        "c@wf2",
+        "c@wf10",
+        "association@j00004",
+        "c@wf20",
+        "indexjob@index_wf20",
+        "c@wf17",
+        "c@wf32",
+        "c@wf1",
+        "association@j00008_002",
+        "c@graduates_welcome",
+        "foreigners@foreigners_tick",
+        "c@wf7",
+        "c@wf9"
+      ],
+      "languageRequirements": [
+        {
+          "language": 2,
+          "ability": {
+            "listening": 2,
+            "speaking": 2,
+            "reading": 2,
+            "writing": 2
+          }
+        }
+      ],
+      "acceptRole": [
+        2,
+        8,
+        32,
+        64
+      ],
+      "employeeCount": 25,
+      "pcSkills": [
+        {
+          "code": "12001008003",
+          "description": "Excel"
+        },
+        {
+          "code": "12001008012",
+          "description": "PowerPoint"
+        },
+        {
+          "code": "12001008016",
+          "description": "Word"
+        }
+      ],
+      "pddScore": 0.0014522447,
+      "isSave": null,
+      "interactionRecord": {
+        "lastProcessedResumeAtTime": null,
+        "lastCustReplyTimestamp": 1771923225,
+        "nowTimestamp": 1776258070
+      },
+      "isApplied": null,
+      "applyDate": null,
+      "userApplyCount": null
+    },
+    {
+      "appearDate": "20260414",
+      "applyCnt": 2,
+      "coIndustry": 1001002001,
+      "coIndustryDesc": "電信相關業",
+      "custName": "大台中數位有線電視股份有限公司",
+      "custNo": "97176790000",
+      "description": "1.工程後端系統安排裝機、維修、派單報表、開通換機資料核對\n2.協助工程部接聽電話及簡易回單、工程師物料整理、每日工單整理\n3.其他庶務及文書作業處理\n\n工程助理職位，負責協助工程文書作業、工程事務處理以及專案相關的資料彙整等工作。內勤工作無業績",
+      "descSnippet": "1.[[[工程]]]後端系統安排裝機、維修、派單報表、開通換機[[[資料]]]核對\n2.協助[[[工程]]]部接聽電話及簡易回單、[[[工程師]]]物料整理、每日工單整理\n3.其他庶務及文書作業處理\n\n[[[工程]]]助理職位，負責協助[[[工程]]]文書作業、[[[工程]]]事務處理以及專案相關的[[[資料]]]彙整等工作。內勤工作無業績",
+      "mrtDist": 0,
+      "jobAddress": "德芳南路277號",
+      "jobAddrNo": 6001008010,
+      "jobAddrNoDesc": "台中市大里區",
+      "jobName": "工程管理師(工程助理)",
+      "jobNameSnippet": "[[[工程]]]管理師([[[工程]]]助理)",
+      "jobNo": "11307765",
+      "jobRo": 1,
+      "jobType": 0,
+      "lat": 24.1024274,
+      "lon": 120.6861701,
+      "link": {
+        "job": "https://www.104.com.tw/job/6qd4l",
+        "cust": "https://www.104.com.tw/company/18n4jv1s",
+        "applyAnalyze": "https://www.104.com.tw/jobs/apply/analysis/6qd4l?channel=104rpt"
+      },
+      "major": [],
+      "mrt": "",
+      "mrtDesc": "",
+      "optionEdu": [
+        4,
+        5
+      ],
+      "period": 0,
+      "remoteWorkType": 0,
+      "s10": 50,
+      "salaryHigh": 32000,
+      "salaryLow": 30000,
+      "tags": {
+        "wf2": {
+          "desc": "",
+          "param": "wf2"
+        },
+        "wf1": {
+          "desc": "",
+          "param": "wf1"
+        },
+        "wf15": {
+          "desc": "",
+          "param": "wf15"
+        },
+        "wf32": {
+          "desc": "",
+          "param": "wf32"
+        },
+        "wf7": {
+          "desc": "",
+          "param": "wf7"
+        },
+        "wf35": {
+          "desc": "",
+          "param": "wf35"
+        },
+        "wf28": {
+          "desc": "",
+          "param": "wf28"
+        },
+        "wf9": {
+          "desc": "",
+          "param": "wf9"
+        },
+        "wf10": {
+          "desc": "",
+          "param": "wf10"
+        }
+      },
+      "s9": [
+        1,
+        2
+      ],
+      "s5": 256,
+      "d3": "08:00-20:30",
+      "hrBehaviorPR": 0.8366319869895515,
+      "jobCat": [
+        2002001012,
+        2012001010,
+        2008001024
+      ],
+      "labels": [
+        "c@graduates_welcome",
+        "c@wf2",
+        "c@wf1",
+        "45plus@45invited",
+        "c@wf15",
+        "c@wf32",
+        "c@wf7",
+        "c@wf35",
+        "college@student_invited",
+        "c@wf28",
+        "indexjob@index_wf35",
+        "association@j00008_002",
+        "senior@senior_job_A",
+        "indexjob@index_wf15",
+        "c@wf9",
+        "association@j00006",
+        "c@wf10",
+        "association@j00008_001"
+      ],
+      "languageRequirements": [
+        {
+          "language": 1,
+          "ability": {
+            "listening": 4,
+            "speaking": 1,
+            "reading": 1,
+            "writing": 4
+          }
+        }
+      ],
+      "acceptRole": [
+        2,
+        64,
+        2048,
+        4096,
+        32768
+      ],
+      "employeeCount": 96,
+      "pcSkills": [
+        {
+          "code": "12001001040",
+          "description": "Windows 7"
+        },
+        {
+          "code": "12001001046",
+          "description": "Windows 10"
+        },
+        {
+          "code": "12001008003",
+          "description": "Excel"
+        },
+        {
+          "code": "12001008011",
+          "description": "Outlook"
+        },
+        {
+          "code": "12001008016",
+          "description": "Word"
+        },
+        {
+          "code": "12001010002",
+          "description": "中文打字20~50"
+        },
+        {
+          "code": "12001010009",
+          "description": "英文打字20~50"
+        }
+      ],
+      "pddScore": 0.0014519892,
+      "isSave": null,
+      "interactionRecord": {
+        "lastProcessedResumeAtTime": 1776226921,
+        "lastCustReplyTimestamp": 1775704328,
+        "nowTimestamp": 1776258070
+      },
+      "isApplied": null,
+      "applyDate": null,
+      "userApplyCount": null
+    },
+    {
+      "appearDate": "20260415",
+      "applyCnt": 4,
+      "coIndustry": 1008003006,
+      "coIndustryDesc": "其他專業／科學及技術業",
+      "custName": "工研院 _財團法人工業技術研究院",
+      "custNo": "2750963000",
+      "description": "本單位因應先進感測與嵌入式系統相關研究計畫需求，誠徵具備嵌入式系統整合與開發經驗之高級研究工程師，參與多感測器系統之設計、整合與實務驗證。相關研發成果後續將應用於無人機與其他移動載具平台。 \n【工作內容】 \n1.嵌入式系統架構設計、開發與系統整合",
+      "descSnippet": "本單位因應先進感測與嵌入式系統相關研究計畫需求，誠徵具備嵌入式系統整合與開發經驗之高級研究[[[工程師]]]，參與多感測器系統之設計、整合與實務驗證。相關研發成果後續將應用於無人機與其他移動載具平台。 \n【工作內容】 \n1.嵌入式系統架構設計、開發與系統整合",
+      "mrtDist": 0,
+      "jobAddress": "工業二路31號",
+      "jobAddrNo": 6001014006,
+      "jobAddrNoDesc": "台南市安南區",
+      "jobName": "工研院感測系統中心_嵌入式系統整合工程師(創新/M100)",
+      "jobNameSnippet": "工研院感測系統中心_嵌入式系統整合[[[工程師]]](創新/M100)",
+      "jobNo": "15026412",
+      "jobRo": 1,
+      "jobType": 2,
+      "lat": 23.0329267,
+      "lon": 120.1583069,
+      "link": {
+        "job": "https://www.104.com.tw/job/8y2gc",
+        "cust": "https://www.104.com.tw/company/19huomw",
+        "applyAnalyze": "https://www.104.com.tw/jobs/apply/analysis/8y2gc?channel=104rpt"
+      },
+      "major": [
+        "電機電子工程相關",
+        "資訊工程相關"
+      ],
+      "mrt": "",
+      "mrtDesc": "",
+      "optionEdu": [
+        5,
+        6
+      ],
+      "period": 0,
+      "remoteWorkType": 2,
+      "s10": 10,
+      "salaryHigh": 0,
+      "salaryLow": 0,
+      "tags": {
+        "remote": {
+          "desc": "遠端工作"
+        },
+        "wf3": {
+          "desc": "",
+          "param": "wf3"
+        },
+        "wf30": {
+          "desc": "",
+          "param": "wf30"
+        },
+        "wf8": {
+          "desc": "",
+          "param": "wf8"
+        },
+        "wf9": {
+          "desc": "",
+          "param": "wf9"
+        },
+        "wf25": {
+          "desc": "",
+          "param": "wf25"
+        },
+        "wf19": {
+          "desc": "",
+          "param": "wf19"
+        },
+        "wf7": {
+          "desc": "",
+          "param": "wf7"
+        },
+        "wf35": {
+          "desc": "",
+          "param": "wf35"
+        },
+        "wf1": {
+          "desc": "",
+          "param": "wf1"
+        },
+        "wf12": {
+          "desc": "",
+          "param": "wf12"
+        },
+        "wf2": {
+          "desc": "",
+          "param": "wf2"
+        },
+        "wf23": {
+          "desc": "",
+          "param": "wf23"
+        },
+        "wf33": {
+          "desc": "",
+          "param": "wf33"
+        },
+        "wf10": {
+          "desc": "",
+          "param": "wf10"
+        },
+        "wf16": {
+          "desc": "",
+          "param": "wf16"
+        },
+        "wf18": {
+          "desc": "",
+          "param": "wf18"
+        },
+        "wf27": {
+          "desc": "",
+          "param": "wf27"
+        },
+        "wf34": {
+          "desc": "",
+          "param": "wf34"
+        },
+        "wf21": {
+          "desc": "",
+          "param": "wf21"
+        },
+        "wf28": {
+          "desc": "",
+          "param": "wf28"
+        }
+      },
+      "s9": [
+        1
+      ],
+      "s5": 0,
+      "d3": "08:00~17:00",
+      "hrBehaviorPR": 0.17339541515360796,
+      "jobCat": [
+        2007001004,
+        2008001005,
+        2007001005
+      ],
+      "labels": [
+        "c@wf3",
+        "indexjob@index_wf21",
+        "c@wf30",
+        "c@wf8",
+        "indexjob@index_wf35",
+        "indexjob@index_wf8",
+        "association@j00008_002",
+        "c@wf9",
+        "c@wf25",
+        "c@wf19",
+        "c@wf7",
+        "foreigners@full_fc_em_jbs",
+        "c@wf35",
+        "c@wf1",
+        "c@wf12",
+        "association@j00005_002",
+        "c@wf2",
+        "c@wf23",
+        "c@graduates_welcome",
+        "c@wf33",
+        "c@wf10",
+        "c@wf16",
+        "c@wf18",
+        "c@wf27",
+        "indexjob@index_wf33",
+        "c@wf34",
+        "foreigners@pt_fc_em_jbs",
+        "c@wf21",
+        "green_collar@green_collar_job",
+        "indexjob@index_wf12",
+        "c@wf28",
+        "foreigners@fc_empmidchinese_jbs"
+      ],
+      "languageRequirements": [
+        {
+          "language": 1,
+          "ability": {
+            "listening": 8,
+            "speaking": 8,
+            "reading": 8,
+            "writing": 8
+          }
+        }
+      ],
+      "acceptRole": [
+        2
+      ],
+      "employeeCount": 6000,
+      "pcSkills": [],
+      "pddScore": 0.0014515352,
+      "isSave": null,
+      "interactionRecord": {
+        "lastProcessedResumeAtTime": 1776215297,
+        "lastCustReplyTimestamp": null,
+        "nowTimestamp": 1776258070
+      },
+      "isApplied": null,
+      "applyDate": null,
+      "userApplyCount": null
+    },
+    {
+      "appearDate": "20260413",
+      "applyCnt": 5,
+      "coIndustry": 1008003006,
+      "coIndustryDesc": "其他專業／科學及技術業",
+      "custName": "財團法人紡織產業綜合研究所",
+      "custNo": "1891206000",
+      "description": "發相關技術文件，協助醫療器材軟體安全認證（如 IEC 62304、ISO 14971 等）\n5.與硬體工程師、生醫工程師及雲端團隊跨部門協作，完成系統整合與產品優化\n\n預期成果：\n1.專案計畫執行及業務推動\n2.專利申請、論文發表\n3.協助產業界申",
+      "descSnippet": "發相關技術文件，協助醫療器材軟體安全認證（如 IEC 62304、ISO 14971 等）\n5.與硬體[[[工程師]]]、生醫[[[工程師]]]及雲端團隊跨部門協作，完成系統整合與產品優化\n\n預期成果：\n1.專案計畫執行及業務推動\n2.專利申請、論文發表\n3.協助產業界申",
+      "mrtDist": 0.2,
+      "jobAddress": "承天路6號",
+      "jobAddrNo": 6001002016,
+      "jobAddrNoDesc": "新北市土城區",
+      "jobName": "軟體工程師（穿戴裝置／醫療應用系統）(土城場區/智紡組)",
+      "jobNameSnippet": "軟體[[[工程師]]]（穿戴裝置／醫療應用系統）(土城場區/智紡組)",
+      "jobNo": "15082135",
+      "jobRo": 1,
+      "jobType": 0,
+      "lat": 24.9651835,
+      "lon": 121.4367146,
+      "link": {
+        "job": "https://www.104.com.tw/job/8z9g7",
+        "cust": "https://www.104.com.tw/company/v9z3w0",
+        "applyAnalyze": "https://www.104.com.tw/jobs/apply/analysis/8z9g7?channel=104rpt"
+      },
+      "major": [
+        "電機電子工程相關",
+        "資訊工程相關"
+      ],
+      "mrt": "99001005002",
+      "mrtDesc": "捷運永寧站",
+      "optionEdu": [
+        4,
+        5,
+        6
+      ],
+      "period": 3,
+      "remoteWorkType": 0,
+      "s10": 10,
+      "salaryHigh": 0,
+      "salaryLow": 0,
+      "tags": {
+        "wf34": {
+          "desc": "",
+          "param": "wf34"
+        },
+        "wf23": {
+          "desc": "",
+          "param": "wf23"
+        },
+        "wf18": {
+          "desc": "",
+          "param": "wf18"
+        },
+        "wf30": {
+          "desc": "",
+          "param": "wf30"
+        },
+        "wf7": {
+          "desc": "",
+          "param": "wf7"
+        },
+        "wf1": {
+          "desc": "",
+          "param": "wf1"
+        },
+        "wf13": {
+          "desc": "",
+          "param": "wf13"
+        },
+        "wf10": {
+          "desc": "",
+          "param": "wf10"
+        },
+        "wf9": {
+          "desc": "",
+          "param": "wf9"
+        },
+        "wf3": {
+          "desc": "",
+          "param": "wf3"
+        },
+        "wf27": {
+          "desc": "",
+          "param": "wf27"
+        },
+        "wf31": {
+          "desc": "",
+          "param": "wf31"
+        },
+        "wf25": {
+          "desc": "",
+          "param": "wf25"
+        },
+        "landmark": {
+          "desc": "距捷運永寧站約200公尺"
+        }
+      },
+      "s9": [
+        1
+      ],
+      "s5": 0,
+      "d3": "08:00~17:00",
+      "hrBehaviorPR": 0.4792634838594693,
+      "jobCat": [
+        2008003007,
+        2007001004,
+        2008001005
+      ],
+      "labels": [
+        "c@wf34",
+        "indexjob@index_wf13",
+        "indexjob@index_new73",
+        "c@wf23",
+        "c@wf18",
+        "c@wf30",
+        "c@wf7",
+        "c@wf1",
+        "c@wf13",
+        "c@wf10",
+        "c@wf9",
+        "indexjob@index_new11",
+        "c@wf3",
+        "c@wf27",
+        "c@wf31",
+        "c@wf25"
+      ],
+      "languageRequirements": [
+        {
+          "language": 1,
+          "ability": {
+            "listening": 2,
+            "speaking": 2,
+            "reading": 2,
+            "writing": 2
+          }
+        }
+      ],
+      "acceptRole": [],
+      "employeeCount": 350,
+      "pcSkills": [],
+      "pddScore": 0.0014509591,
+      "isSave": null,
+      "interactionRecord": {
+        "lastProcessedResumeAtTime": 1776246967,
+        "lastCustReplyTimestamp": 1774923023,
+        "nowTimestamp": 1776258070
+      },
+      "isApplied": null,
+      "applyDate": null,
+      "userApplyCount": null
+    },
+    {
+      "appearDate": "20260108",
+      "applyCnt": 7,
+      "coIndustry": 1001001002,
+      "coIndustryDesc": "電腦軟體服務業",
+      "custName": "炫石有限公司",
+      "custNo": "130000000241271",
+      "description": "【工作內容】\n1. 負責過網站系統的核心開發，確保系統的高效性和可擴充套件性。\n2. 分析使用者需求，設計高效能的軟體架構。\n3. 編寫高質量的程式碼，並進行程式碼審查，以維持程式碼質量。\n4. 與產品經理和其他工程師協作，解決技術問題。\n5.",
+      "descSnippet": "【工作內容】\n1. 負責過網站系統的核心開發，確保系統的高效性和可擴充套件性。\n2. 分析使用者需求，設計高效能的軟體架構。\n3. 編寫高質量的程式碼，並進行程式碼審查，以維持程式碼質量。\n4. 與產品經理和其他[[[工程師]]]協作，解決技術問題。\n5.",
+      "mrtDist": 0,
+      "jobAddress": "",
+      "jobAddrNo": 6001001007,
+      "jobAddrNoDesc": "台北市信義區",
+      "jobName": "Java 工程師 / Java Developer",
+      "jobNameSnippet": "Java [[[工程師]]] / Java Developer",
+      "jobNo": "14308125",
+      "jobRo": 1,
+      "jobType": 2,
+      "lat": 25.0409201,
+      "lon": 121.5720055,
+      "link": {
+        "job": "https://www.104.com.tw/job/8io7x",
+        "cust": "https://www.104.com.tw/company/1a2x6bn5h3",
+        "applyAnalyze": "https://www.104.com.tw/jobs/apply/analysis/8io7x?channel=104rpt"
+      },
+      "major": [],
+      "mrt": "",
+      "mrtDesc": "",
+      "optionEdu": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "period": 4,
+      "remoteWorkType": 0,
+      "s10": 50,
+      "salaryHigh": 9999999,
+      "salaryLow": 60000,
+      "tags": {
+        "wf8": {
+          "desc": "",
+          "param": "wf8"
+        },
+        "wf1": {
+          "desc": "",
+          "param": "wf1"
+        }
+      },
+      "s9": [
+        1
+      ],
+      "s5": 0,
+      "d3": "",
+      "hrBehaviorPR": 0.36901998351415777,
+      "jobCat": [
+        2007001016,
+        2007001004
+      ],
+      "labels": [
+        "indexjob@index_wf8",
+        "indexjob@index_new28",
+        "c@wf8",
+        "c@wf1",
+        "indexjob@index_new5"
+      ],
+      "languageRequirements": [],
+      "acceptRole": [],
+      "employeeCount": 0,
+      "pcSkills": [
+        {
+          "code": "12001003025",
+          "description": "Java"
+        },
+        {
+          "code": "12001003053",
+          "description": "Spring"
+        },
+        {
+          "code": "12001004032",
+          "description": "MySQL"
+        }
+      ],
+      "pddScore": 0.0014494315,
+      "isSave": null,
+      "interactionRecord": {
+        "lastProcessedResumeAtTime": 1776020132,
+        "lastCustReplyTimestamp": null,
+        "nowTimestamp": 1776258070
+      },
+      "isApplied": null,
+      "applyDate": null,
+      "userApplyCount": null
+    },
+    {
+      "appearDate": "20260412",
+      "applyCnt": 2,
+      "coIndustry": 1014004001,
+      "coIndustryDesc": "電力供應業",
+      "custName": "六健工程有限公司",
+      "custNo": "130000000062779",
+      "description": "B.) 具備基本的繪圖能力，如AutoCAD、Photoshop、AI等。\n  (C.) 熟悉使用Google雲端作業，能高效進行文件管理和共享。\n\n•\t加分條件和學歷:\n  (A.) 持有品管工程師執照、相關安全衛生證照（如乙級安全衛生證照）者優",
+      "descSnippet": "B.) 具備基本的繪圖能力，如AutoCAD、Photoshop、AI等。\n  (C.) 熟悉使用Google雲端作業，能高效進行文件管理和共享。\n\n•\t加分條件和學歷:\n  (A.) 持有品管[[[工程師]]]執照、相關安全衛生證照（如乙級安全衛生證照）者優",
+      "mrtDist": 0,
+      "jobAddress": "明德北路三段39號",
+      "jobAddrNo": 6001012010,
+      "jobAddrNoDesc": "雲林縣斗六市",
+      "jobName": "行政助理 / 專員（雲林）- 機會來了！面向有組織能力的您！",
+      "jobNameSnippet": "行政助理 / 專員（雲林）- 機會來了！面向有組織能力的您！",
+      "jobNo": "13162644",
+      "jobRo": 1,
+      "jobType": 2,
+      "lat": 23.7122091,
+      "lon": 120.5325421,
+      "link": {
+        "job": "https://www.104.com.tw/job/7u4d0",
+        "cust": "https://www.104.com.tw/company/1a2x6bjbqz",
+        "applyAnalyze": "https://www.104.com.tw/jobs/apply/analysis/7u4d0?channel=104rpt"
+      },
+      "major": [],
+      "mrt": "",
+      "mrtDesc": "",
+      "optionEdu": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "period": 2,
+      "remoteWorkType": 0,
+      "s10": 50,
+      "salaryHigh": 40000,
+      "salaryLow": 31000,
+      "tags": {
+        "wf2": {
+          "desc": "",
+          "param": "wf2"
+        },
+        "wf31": {
+          "desc": "",
+          "param": "wf31"
+        },
+        "wf3": {
+          "desc": "",
+          "param": "wf3"
+        },
+        "wf18": {
+          "desc": "",
+          "param": "wf18"
+        },
+        "wf16": {
+          "desc": "",
+          "param": "wf16"
+        },
+        "wf29": {
+          "desc": "",
+          "param": "wf29"
+        },
+        "wf7": {
+          "desc": "",
+          "param": "wf7"
+        },
+        "wf17": {
+          "desc": "",
+          "param": "wf17"
+        }
+      },
+      "s9": [
+        1
+      ],
+      "s5": 0,
+      "d3": "",
+      "hrBehaviorPR": 0.3235502484015417,
+      "jobCat": [
+        2002001003,
+        2002001012,
+        2002001005
+      ],
+      "labels": [
+        "c@wf2",
+        "c@graduates_welcome",
+        "association@j00008_002",
+        "c@wf31",
+        "indexjob@index_new24",
+        "c@wf3",
+        "c@wf18",
+        "c@wf16",
+        "c@wf29",
+        "c@wf7",
+        "c@wf17"
+      ],
+      "languageRequirements": [],
+      "acceptRole": [
+        2
+      ],
+      "employeeCount": 200,
+      "pcSkills": [
+        {
+          "code": "12001008003",
+          "description": "Excel"
+        },
+        {
+          "code": "12001008006",
+          "description": "Internet Explorer"
+        },
+        {
+          "code": "12001008016",
+          "description": "Word"
+        },
+        {
+          "code": "12002002001",
+          "description": "Adobe Photoshop"
+        }
+      ],
+      "pddScore": 0.0014489937,
+      "isSave": null,
+      "interactionRecord": {
+        "lastProcessedResumeAtTime": 1775954844,
+        "lastCustReplyTimestamp": null,
+        "nowTimestamp": 1776258070
+      },
+      "isApplied": null,
+      "applyDate": null,
+      "userApplyCount": null
+    },
+    {
+      "appearDate": "20260415",
+      "applyCnt": 1,
+      "coIndustry": 1013002003,
+      "coIndustryDesc": "其他組織",
+      "custName": "GOOD TV好消息電視台_財團法人加百列福音傳播基金會",
+      "custNo": "81582054000",
+      "description": "在數位化快速發展的時代，我們正尋找一位細心、負責、樂於學習的資訊助理工程師，與我們的技術團隊攜手合作，共同維護並優化內部資訊系統與環境。如果你對電腦、網路與技術支援有興趣，並希望在實務中成長與累積經驗，歡迎加入我們，一起成為穩定、高效、溫暖團隊的",
+      "descSnippet": "在數位化快速發展的時代，我們正尋找一位細心、負責、樂於學習的資訊助理[[[工程師]]]，與我們的技術團隊攜手合作，共同維護並優化內部資訊系統與環境。如果你對電腦、網路與技術支援有興趣，並希望在實務中成長與累積經驗，歡迎加入我們，一起成為穩定、高效、溫暖團隊的",
+      "mrtDist": 0.21,
+      "jobAddress": "中正路911號6樓",
+      "jobAddrNo": 6001002015,
+      "jobAddrNoDesc": "新北市中和區",
+      "jobName": "資訊部助理工程師",
+      "jobNameSnippet": "資訊部助理[[[工程師]]]",
+      "jobNo": "14640929",
+      "jobRo": 1,
+      "jobType": 0,
+      "lat": 25.0065421,
+      "lon": 121.4832534,
+      "link": {
+        "job": "https://www.104.com.tw/job/8pt0h",
+        "cust": "https://www.104.com.tw/company/11h7ujqo",
+        "applyAnalyze": "https://www.104.com.tw/jobs/apply/analysis/8pt0h?channel=104rpt"
+      },
+      "major": [
+        "資訊管理相關",
+        "資訊工程相關"
+      ],
+      "mrt": "99001006008",
+      "mrtDesc": "捷運中原站",
+      "optionEdu": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "period": 2,
+      "remoteWorkType": 0,
+      "s10": 50,
+      "salaryHigh": 45000,
+      "salaryLow": 35000,
+      "tags": {
+        "landmark": {
+          "desc": "距捷運中原站約210公尺"
+        }
+      },
+      "s9": [
+        1
+      ],
+      "s5": 0,
+      "d3": "09:00-18:00",
+      "hrBehaviorPR": 0.14712723060128768,
+      "jobCat": [
+        2007001019,
+        2007002005
+      ],
+      "labels": [
+        "c@graduates_welcome",
+        "senior@senior_job_G",
+        "association@j00005_002",
+        "foreigners@full_fc_em_jbs",
+        "association@j00008_002"
+      ],
+      "languageRequirements": [],
+      "acceptRole": [
+        2,
+        64,
+        2048,
+        32768
+      ],
+      "employeeCount": 200,
+      "pcSkills": [],
+      "pddScore": 0.0014483454,
+      "isSave": null,
+      "interactionRecord": {
+        "lastProcessedResumeAtTime": null,
+        "lastCustReplyTimestamp": null,
+        "nowTimestamp": 1776258070
+      },
+      "isApplied": null,
+      "applyDate": null,
+      "userApplyCount": null
+    },
+    {
+      "appearDate": "20260402",
+      "applyCnt": 2,
+      "coIndustry": 1011001003,
+      "coIndustryDesc": "其他營造業",
+      "custName": "琦瑋科技有限公司",
+      "custNo": "130000000077832",
+      "description": " Odoo 的 App 開發、測試、上架。\n\n全端工程師在現今科技產業中扮演著舉足輕重的角色，負責開發與維護網頁、應用程式等相關技術，具有高度的市場需求性與發展前景。\n如果您具備以上經驗與技能，並且熱愛技術研發，歡迎加入我們的團隊！讓我們一起打造更好的產品",
+      "descSnippet": " Odoo 的 App 開發、測試、上架。\n\n全端[[[工程師]]]在現今科技產業中扮演著舉足輕重的角色，負責開發與維護網頁、應用程式等相關技術，具有高度的市場需求性與發展前景。\n如果您具備以上經驗與技能，並且熱愛技術研發，歡迎加入我們的團隊！讓我們一起打造更好的產品",
+      "mrtDist": 0,
+      "jobAddress": "園區二路356巷20號",
+      "jobAddrNo": 6001006008,
+      "jobAddrNoDesc": "新竹縣寶山鄉",
+      "jobName": "系統開發維運工程師",
+      "jobNameSnippet": "系統開發維運[[[工程師]]]",
+      "jobNo": "15005224",
+      "jobRo": 1,
+      "jobType": 0,
+      "lat": 24.7636951,
+      "lon": 121.016838,
+      "link": {
+        "job": "https://www.104.com.tw/job/8xm3s",
+        "cust": "https://www.104.com.tw/company/1a2x6bjnd4",
+        "applyAnalyze": "https://www.104.com.tw/jobs/apply/analysis/8xm3s?channel=104rpt"
+      },
+      "major": [],
+      "mrt": "",
+      "mrtDesc": "",
+      "optionEdu": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "period": 6,
+      "remoteWorkType": 0,
+      "s10": 50,
+      "salaryHigh": 120000,
+      "salaryLow": 70000,
+      "tags": {
+        "wf26": {
+          "desc": "",
+          "param": "wf26"
+        },
+        "wf7": {
+          "desc": "",
+          "param": "wf7"
+        },
+        "wf2": {
+          "desc": "",
+          "param": "wf2"
+        },
+        "wf29": {
+          "desc": "",
+          "param": "wf29"
+        },
+        "wf10": {
+          "desc": "",
+          "param": "wf10"
+        },
+        "wf1": {
+          "desc": "",
+          "param": "wf1"
+        },
+        "wf31": {
+          "desc": "",
+          "param": "wf31"
+        }
+      },
+      "s9": [
+        1
+      ],
+      "s5": 0,
+      "d3": "",
+      "hrBehaviorPR": 0.23801768886314523,
+      "jobCat": [
+        2007001017,
+        2007001004
+      ],
+      "labels": [
+        "c@wf26",
+        "c@wf7",
+        "c@wf2",
+        "indexjob@index_new28",
+        "c@wf29",
+        "indexjob@index_new14",
+        "c@wf10",
+        "c@wf1",
+        "c@wf31"
+      ],
+      "languageRequirements": [],
+      "acceptRole": [],
+      "employeeCount": 0,
+      "pcSkills": [],
+      "pddScore": 0.0014464401,
+      "isSave": null,
+      "interactionRecord": {
+        "lastProcessedResumeAtTime": 1775696592,
+        "lastCustReplyTimestamp": 1768742544,
+        "nowTimestamp": 1776258070
+      },
+      "isApplied": null,
+      "applyDate": null,
+      "userApplyCount": null
+    },
+    {
+      "appearDate": "20260306",
+      "applyCnt": 0,
+      "coIndustry": 1009001001,
+      "coIndustryDesc": "人力仲介代徵",
+      "custName": "104獵才顧問_一零四資訊科技股份有限公司",
+      "custNo": "11111119000",
+      "description": "ETL informatica\n1. 資料應用需求收集。 \n2. 資料模型設計及開發。 \n3. 批次作業流程設計及開發。",
+      "descSnippet": "ETL informatica\n1. [[[資料]]]應用需求收集。 \n2. [[[資料]]]模型設計及開發。 \n3. 批次作業流程設計及開發。",
+      "mrtDist": 0,
+      "jobAddress": "",
+      "jobAddrNo": 6001001011,
+      "jobAddrNoDesc": "台北市南港區",
+      "jobName": "資深資料倉儲工程師 | FG04013839",
+      "jobNameSnippet": "資深[[[資料]]]倉儲[[[工程師]]] | FG04013839",
+      "jobNo": "14893804",
+      "jobRo": 7,
+      "jobType": 2,
+      "lat": 25.0312347,
+      "lon": 121.6111949,
+      "link": {
+        "job": "https://www.104.com.tw/job/8v84s",
+        "cust": "https://www.104.com.tw/company/53r9uag",
+        "applyAnalyze": "https://www.104.com.tw/jobs/apply/analysis/8v84s?channel=104rpt"
+      },
+      "major": [],
+      "mrt": "",
+      "mrtDesc": "",
+      "optionEdu": [
+        4,
+        5,
+        6
+      ],
+      "period": 9,
+      "remoteWorkType": 0,
+      "s10": 10,
+      "salaryHigh": 0,
+      "salaryLow": 0,
+      "tags": [],
+      "s9": [
+        1
+      ],
+      "s5": 0,
+      "d3": "",
+      "hrBehaviorPR": 0,
+      "jobCat": [
+        2007001009,
+        2007001007
+      ],
+      "labels": [],
+      "languageRequirements": [],
+      "acceptRole": [],
+      "employeeCount": 820,
+      "pcSkills": [],
+      "pddScore": 0.0014463132,
+      "isSave": null,
+      "interactionRecord": {
+        "lastProcessedResumeAtTime": null,
+        "lastCustReplyTimestamp": null,
+        "nowTimestamp": 1776258070
+      },
+      "isApplied": null,
+      "applyDate": null,
+      "userApplyCount": null
+    },
+    {
+      "appearDate": "20260409",
+      "applyCnt": 8,
+      "coIndustry": 1001001006,
+      "coIndustryDesc": "其它軟體及網路相關業",
+      "custName": "雲端力鍊股份有限公司",
+      "custNo": "130000000250568",
+      "description": "我們誠摯邀請對健身產業充滿熱情且具備技術能力的軟體工程師加入！在這裡，你將參與創新的後端開發，與團隊一起打造高效能的產品。如果你樂於接受挑戰，並希望在技術和團隊合作中共同成長，我們期待與你聊聊！!\n\n【工作內容】\n負責軟體系統的分析、設計與程式開",
+      "descSnippet": "我們誠摯邀請對健身產業充滿熱情且具備技術能力的軟體[[[工程師]]]加入！在這裡，你將參與創新的後端開發，與團隊一起打造高效能的產品。如果你樂於接受挑戰，並希望在技術和團隊合作中共同成長，我們期待與你聊聊！!\n\n【工作內容】\n負責軟體系統的分析、設計與程式開",
+      "mrtDist": 0.43,
+      "jobAddress": "武昌街一段18號6樓",
+      "jobAddrNo": 6001001001,
+      "jobAddrNoDesc": "台北市中正區",
+      "jobName": "【積極徵才】PHP後端工程師 Backend Engineer",
+      "jobNameSnippet": "【積極徵才】PHP後端[[[工程師]]] Backend Engineer",
+      "jobNo": "14581744",
+      "jobRo": 1,
+      "jobType": 0,
+      "lat": 25.0439381,
+      "lon": 121.5125261,
+      "link": {
+        "job": "https://www.104.com.tw/job/8ojcg",
+        "cust": "https://www.104.com.tw/company/1a2x6bncnc",
+        "applyAnalyze": "https://www.104.com.tw/jobs/apply/analysis/8ojcg?channel=104rpt"
+      },
+      "major": [],
+      "mrt": "99001002008",
+      "mrtDesc": "捷運台大醫院站",
+      "optionEdu": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "period": 4,
+      "remoteWorkType": 0,
+      "s10": 60,
+      "salaryHigh": 1000000,
+      "salaryLow": 800000,
+      "tags": {
+        "wf7": {
+          "desc": "",
+          "param": "wf7"
+        },
+        "wf2": {
+          "desc": "",
+          "param": "wf2"
+        },
+        "wf10": {
+          "desc": "",
+          "param": "wf10"
+        },
+        "wf31": {
+          "desc": "",
+          "param": "wf31"
+        },
+        "wf28": {
+          "desc": "",
+          "param": "wf28"
+        },
+        "wf14": {
+          "desc": "",
+          "param": "wf14"
+        },
+        "wf9": {
+          "desc": "",
+          "param": "wf9"
+        },
+        "landmark": {
+          "desc": "距捷運台大醫院站約430公尺"
+        }
+      },
+      "s9": [
+        1
+      ],
+      "s5": 0,
+      "d3": "09:00-18:00(往後彈性一小時)",
+      "hrBehaviorPR": 0.7669614810524206,
+      "jobCat": [
+        2007001004,
+        2007001016,
+        2007001017
+      ],
+      "labels": [
+        "c@wf7",
+        "c@wf2",
+        "indexjob@index_new7",
+        "c@wf10",
+        "indexjob@index_new28",
+        "c@wf31",
+        "c@wf28",
+        "c@wf14",
+        "c@wf9",
+        "indexjob@index_wf14"
+      ],
+      "languageRequirements": [
+        {
+          "language": 1,
+          "ability": {
+            "listening": 8,
+            "speaking": 8,
+            "reading": 8,
+            "writing": 8
+          }
+        }
+      ],
+      "acceptRole": [],
+      "employeeCount": 30,
+      "pcSkills": [
+        {
+          "code": "12001001007",
+          "description": "Linux"
+        },
+        {
+          "code": "12001002018",
+          "description": "Git"
+        },
+        {
+          "code": "12001003041",
+          "description": "PHP"
+        },
+        {
+          "code": "12001003045",
+          "description": "Python"
+        },
+        {
+          "code": "12001004032",
+          "description": "MySQL"
+        },
+        {
+          "code": "12001005023",
+          "description": "AWS"
+        },
+        {
+          "code": "12001006034",
+          "description": "Node.js"
+        }
+      ],
+      "pddScore": 0.0014438644,
+      "isSave": null,
+      "interactionRecord": {
+        "lastProcessedResumeAtTime": 1776128580,
+        "lastCustReplyTimestamp": 1774505896,
+        "nowTimestamp": 1776258070
+      },
+      "isApplied": null,
+      "applyDate": null,
+      "userApplyCount": null
+    },
+    {
+      "appearDate": "20260414",
+      "applyCnt": 4,
+      "coIndustry": 1001001001,
+      "coIndustryDesc": "電腦系統整合服務業",
+      "custName": "HUNG YANG SOFTWARE TECH. CO., LTD._鴻揚科技有限公司",
+      "custNo": "80492837000",
+      "description": " Jira、Redmine、GitHub Issues 等) 進行問題回報與後續追蹤，並清楚記錄問題重現方法。定義Bug優先級別及持續協助工程師釐清問題根源並確認修正效果，讓團隊能高效排除錯誤。\n\n【跨部門協作，與團隊共同前進】\n在測試與驗收過程中，積極與",
+      "descSnippet": " Jira、Redmine、GitHub Issues 等) 進行問題回報與後續追蹤，並清楚記錄問題重現方法。定義Bug優先級別及持續協助[[[工程師]]]釐清問題根源並確認修正效果，讓團隊能高效排除錯誤。\n\n【跨部門協作，與團隊共同前進】\n在測試與驗收過程中，積極與",
+      "mrtDist": 0.22,
+      "jobAddress": "忠孝東路六段21號6樓",
+      "jobAddrNo": 6001001011,
+      "jobAddrNoDesc": "台北市南港區",
+      "jobName": "Junior Software Testing Engineer : 測試工程師",
+      "jobNameSnippet": "Junior Software Testing Engineer : 測試[[[工程師]]]",
+      "jobNo": "11378836",
+      "jobRo": 1,
+      "jobType": 2,
+      "lat": 25.0469955,
+      "lon": 121.5826724,
+      "link": {
+        "job": "https://www.104.com.tw/job/6rvys",
+        "cust": "https://www.104.com.tw/company/10z7cuiw",
+        "applyAnalyze": "https://www.104.com.tw/jobs/apply/analysis/6rvys?channel=104rpt"
+      },
+      "major": [],
+      "mrt": "99001005020",
+      "mrtDesc": "捷運後山埤站",
+      "optionEdu": [
+        4,
+        5,
+        6
+      ],
+      "period": 0,
+      "remoteWorkType": 0,
+      "s10": 50,
+      "salaryHigh": 42000,
+      "salaryLow": 36000,
+      "tags": {
+        "wf8": {
+          "desc": "",
+          "param": "wf8"
+        },
+        "wf2": {
+          "desc": "",
+          "param": "wf2"
+        },
+        "wf31": {
+          "desc": "",
+          "param": "wf31"
+        },
+        "wf1": {
+          "desc": "",
+          "param": "wf1"
+        },
+        "wf17": {
+          "desc": "",
+          "param": "wf17"
+        },
+        "wf30": {
+          "desc": "",
+          "param": "wf30"
+        },
+        "wf3": {
+          "desc": "",
+          "param": "wf3"
+        },
+        "wf10": {
+          "desc": "",
+          "param": "wf10"
+        },
+        "wf7": {
+          "desc": "",
+          "param": "wf7"
+        },
+        "wf29": {
+          "desc": "",
+          "param": "wf29"
+        },
+        "landmark": {
+          "desc": "距捷運後山埤站約220公尺"
+        }
+      },
+      "s9": [
+        1
+      ],
+      "s5": 0,
+      "d3": "",
+      "hrBehaviorPR": 0.4512531467908303,
+      "jobCat": [
+        2007001004,
+        2007001009,
+        2007001006
+      ],
+      "labels": [
+        "c@wf8",
+        "c@wf2",
+        "foreigners@full_fc_em_jbs",
+        "c@wf31",
+        "c@wf1",
+        "c@wf17",
+        "c@wf30",
+        "indexjob@index_wf8",
+        "c@wf3",
+        "c@wf10",
+        "association@j00005_002",
+        "c@graduates_welcome",
+        "association@j00008_002",
+        "indexjob@index_new5",
+        "c@wf7",
+        "foreigners@pt_fc_em_jbs",
+        "c@wf29"
+      ],
+      "languageRequirements": [],
+      "acceptRole": [
+        2
+      ],
+      "employeeCount": 150,
+      "pcSkills": [],
+      "pddScore": 0.0014425437,
+      "isSave": null,
+      "interactionRecord": {
+        "lastProcessedResumeAtTime": 1776135242,
+        "lastCustReplyTimestamp": 1774591748,
+        "nowTimestamp": 1776258070
+      },
+      "isApplied": null,
+      "applyDate": null,
+      "userApplyCount": null
+    },
+    {
+      "appearDate": "20260415",
+      "applyCnt": 7,
+      "coIndustry": 1011003001,
+      "coIndustryDesc": "建築及工程技術服務業",
+      "custName": "美商傑明工程顧問股份有限公司台灣分公司",
+      "custNo": "23988767000",
+      "description": "【職務說明】\n\n我們正在尋找職安衛監造工程師(桃園)，與專案團隊密切合作，共同創造屬於我們的里程碑!\n\n1. 依據「加強公共工程職業安全衛生管理作業要點」落實辦理安全衛生監督查核相關作業。\n2. 督導施工廠商執行工地安全衛生及環境保護等工作。\n3",
+      "descSnippet": "【職務說明】\n\n我們正在尋找職安衛監造[[[工程師]]](桃園)，與專案團隊密切合作，共同創造屬於我們的里程碑!\n\n1. 依據「加強公共[[[工程]]]職業安全衛生管理作業要點」落實辦理安全衛生監督查核相關作業。\n2. 督導施工廠商執行工地安全衛生及環境保護等工作。\n3",
+      "mrtDist": 0,
+      "jobAddress": "",
+      "jobAddrNo": 6001005013,
+      "jobAddrNoDesc": "桃園市蘆竹區",
+      "jobName": "職安衛監造工程師_CMG_桃園",
+      "jobNameSnippet": "職安衛監造[[[工程師]]]_CMG_桃園",
+      "jobNo": "14462817",
+      "jobRo": 1,
+      "jobType": 2,
+      "lat": 25.0784359,
+      "lon": 121.2969674,
+      "link": {
+        "job": "https://www.104.com.tw/job/8lzkx",
+        "cust": "https://www.104.com.tw/company/b0qaj2w",
+        "applyAnalyze": "https://www.104.com.tw/jobs/apply/analysis/8lzkx?channel=104rpt"
+      },
+      "major": [],
+      "mrt": "",
+      "mrtDesc": "",
+      "optionEdu": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "period": 7,
+      "remoteWorkType": 0,
+      "s10": 10,
+      "salaryHigh": 0,
+      "salaryLow": 0,
+      "tags": {
+        "zoneForeign": {
+          "desc": "外商公司",
+          "param": 5
+        },
+        "wf26": {
+          "desc": "",
+          "param": "wf26"
+        },
+        "wf7": {
+          "desc": "",
+          "param": "wf7"
+        },
+        "wf2": {
+          "desc": "",
+          "param": "wf2"
+        },
+        "wf10": {
+          "desc": "",
+          "param": "wf10"
+        },
+        "wf17": {
+          "desc": "",
+          "param": "wf17"
+        },
+        "wf8": {
+          "desc": "",
+          "param": "wf8"
+        },
+        "wf35": {
+          "desc": "",
+          "param": "wf35"
+        },
+        "wf9": {
+          "desc": "",
+          "param": "wf9"
+        },
+        "wf30": {
+          "desc": "",
+          "param": "wf30"
+        },
+        "wf1": {
+          "desc": "",
+          "param": "wf1"
+        },
+        "wf3": {
+          "desc": "",
+          "param": "wf3"
+        },
+        "wf33": {
+          "desc": "",
+          "param": "wf33"
+        },
+        "wf29": {
+          "desc": "",
+          "param": "wf29"
+        },
+        "wf31": {
+          "desc": "",
+          "param": "wf31"
+        }
+      },
+      "s9": [
+        1
+      ],
+      "s5": 0,
+      "d3": "",
+      "hrBehaviorPR": 0.8966538195914184,
+      "jobCat": [
+        2009004008,
+        2009004001,
+        2012001004
+      ],
+      "labels": [
+        "indexjob@index_wf35",
+        "green_collar@green_collar_job",
+        "c@wf26",
+        "c@wf7",
+        "c@wf2",
+        "indexjob@index_new39",
+        "c@wf10",
+        "c@wf17",
+        "c@wf8",
+        "c@wf35",
+        "c@wf9",
+        "indexjob@index_wf33",
+        "c@wf30",
+        "c@wf1",
+        "c@wf3",
+        "indexjob@index_wf8",
+        "c@wf33",
+        "c@wf29",
+        "c@wf31"
+      ],
+      "languageRequirements": [],
+      "acceptRole": [],
+      "employeeCount": 300,
+      "pcSkills": [
+        {
+          "code": "12001008003",
+          "description": "Excel"
+        },
+        {
+          "code": "12001008011",
+          "description": "Outlook"
+        },
+        {
+          "code": "12001008012",
+          "description": "PowerPoint"
+        },
+        {
+          "code": "12001008016",
+          "description": "Word"
+        }
+      ],
+      "pddScore": 0.0014423499,
+      "isSave": null,
+      "interactionRecord": {
+        "lastProcessedResumeAtTime": 1776248716,
+        "lastCustReplyTimestamp": 1775713430,
+        "nowTimestamp": 1776258070
+      },
+      "isApplied": null,
+      "applyDate": null,
+      "userApplyCount": null
+    }
+  ],
+  "metadata": {
+    "pagination": {
+      "count": 20,
+      "currentPage": 119,
+      "lastPage": 150,
+      "total": 5533
+    },
+    "isPreciseHotJob": null,
+    "filterQuery": {
+      "order": 15,
+      "asc": 0,
+      "keyword": "資料工程師",
+      "fz": 8,
+      "kwop": 7,
+      "excludeKwFz": 4,
+      "excludeKwKwop": 8,
+      "enableJobNoTopOrder": 1,
+      "ro": [
+        0
+      ],
+      "scstrict": 0,
+      "scneg": 0,
+      "page": 119,
+      "pagesize": 20
+    },
+    "personalBoost": 0
+  }
+}

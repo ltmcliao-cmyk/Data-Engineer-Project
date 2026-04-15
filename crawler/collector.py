@@ -9,14 +9,24 @@ from playwright.async_api import async_playwright
 
 
 class JobCollector:
+    """
+    K = "資料工程師" # 職稱
+    U = "https://www.104.com.tw/" # 104首頁
+    bronze_json_by_page = JobCollector(keyword = K, search_url = U)
+    asyncio.run(bronze_json_by_page.intercept_auth_headers())
+    bronze_json_by_page.fetch_all(max_pages = 150, order = 15, target_date = "2026-01-01") 
+    
+    # data/"raw"/"target_date"/f"{target_date}-{K}-page{page}.json"
+    
+    """
     def __init__(self, keyword: str, search_url: str):
         self.keyword = keyword
         self.search_url = search_url
         self.api_url = "https://www.104.com.tw/jobs/search/api/jobs"
         self.headers: Optional[Dict[str, str]] = None
-        self.cookies: Optional[Dict[str, str]] = None
         self.data_dir = "data"
         os.makedirs(self.data_dir, exist_ok=True)
+        self.cookies: Optional[Dict[str, str]] = None
 
     # -----------------------------
     # 1️⃣ 拿 headers + cookies 
@@ -40,7 +50,6 @@ class JobCollector:
                         pass
 
             page.on("response", handle_response)
-
             try:
                 await page.goto(self.search_url, wait_until="domcontentloaded")
 
@@ -75,7 +84,7 @@ class JobCollector:
     # -----------------------------
     # 2️⃣ 打 API（翻頁）
     # -----------------------------
-    def fetch_page(self, page: int):
+    def fetch_page(self, page: int, order:int):
         if not self.headers:
             raise Exception("還沒拿 headers")
 
@@ -83,7 +92,7 @@ class JobCollector:
             "jobsource": "index_s",
             "keyword": self.keyword,
             "mode": "s",
-            "order": "16",
+            "order": order,
             "page": page,
             "pagesize": 20,
             "searchJobs": 1
@@ -107,28 +116,26 @@ class JobCollector:
     # -----------------------------
 
 
-    def fetch_all(self, max_pages: int = 10):
+    def fetch_all(self, max_pages: int = 10, order: int = 16, target_date: str = None):
       
-
-
         root_dir = Path(__file__).resolve().parent.parent
         
-  
-        today_str = datetime.now().strftime("%Y-%m-%d")
+        if target_date:
+            today_str = target_date
+        else:
+            today_str = datetime.now().strftime("%Y-%m-%d")
+            
         raw_dir = root_dir / "data" / "raw" / today_str
-        
-
         raw_dir.mkdir(parents=True, exist_ok=True)
 
         for page in range(1, max_pages + 1):
             print(f"🚀 正在擷取第 {page} 頁...")
 
-            data = self.fetch_page(page)
+            data = self.fetch_page(page, order)
             if not data:
                 print(f" 第 {page} 頁回傳空值，停止抓取。")
                 break
 
-      
             filename = f"{today_str}-{self.keyword}-page{page}.json"
             filepath = raw_dir / filename
             
@@ -142,5 +149,4 @@ if __name__ == "__main__":
     K = "資料工程師"
     U = "https://www.104.com.tw/"
     test = JobCollector(keyword=K,search_url=U)
-    final = asyncio.run(test.intercept_auth_headers())
     test.fetch_all()
