@@ -4,6 +4,7 @@ import requests
 import json
 from datetime import datetime
 from pathlib import Path
+from configs.paths import ProjectPaths
 from typing import Optional, Dict
 from playwright.async_api import async_playwright
 
@@ -19,23 +20,19 @@ class JobCollector:
     # data/"raw"/"target_date"/f"{target_date}-{K}-page{page}.json"
     
     """
-    def __init__(self, keyword: str, search_url: str):
+    def __init__(self, keyword: str, search_url: str , paths_config: ProjectPaths):
         self.keyword = keyword
         self.search_url = search_url
         self.api_url = "https://www.104.com.tw/jobs/search/api/jobs"
         self.headers: Optional[Dict[str, str]] = None
-        self.data_dir = "data"
-        os.makedirs(self.data_dir, exist_ok=True)
+        self.raw_base = paths_config.RAW
         self.cookies: Optional[Dict[str, str]] = None
 
-    # -----------------------------
-    # 1️⃣ 拿 headers + cookies 
-    # -----------------------------
     async def intercept_auth_headers(self) -> bool:
         print("開始攔截 API...")
 
         async with async_playwright() as p:
-            #開瀏覽器>全新的>開新分頁
+          
             browser = await p.chromium.launch(headless=True) 
             context = await browser.new_context() 
             page = await context.new_page()
@@ -81,9 +78,6 @@ class JobCollector:
             finally:
                 await browser.close()
 
-    # -----------------------------
-    # 2️⃣ 打 API（翻頁）
-    # -----------------------------
     def fetch_page(self, page: int, order:int):
         if not self.headers:
             raise Exception("還沒拿 headers")
@@ -111,22 +105,14 @@ class JobCollector:
 
         return res.json()
 
-    # -----------------------------
-    # 3️⃣ 自動翻頁
-    # -----------------------------
-
-
     def fetch_all(self, max_pages: int = 10, order: int = 16, target_date: str = None):
-      
-        root_dir = Path(__file__).resolve().parent.parent
         
         if target_date:
             today_str = target_date
         else:
             today_str = datetime.now().strftime("%Y-%m-%d")
             
-        raw_dir = root_dir / "data" / "raw" / today_str
-        raw_dir.mkdir(parents=True, exist_ok=True)
+        raw_dir = self.raw_base
 
         for page in range(1, max_pages + 1):
             print(f"🚀 正在擷取第 {page} 頁...")
@@ -137,13 +123,11 @@ class JobCollector:
                 break
 
             filename = f"{today_str}-{self.keyword}-page{page}.json"
-            filepath = raw_dir / filename
+            filepath = raw_dir / today_str /filename
             
             # 5. 寫入 JSON (ensure_ascii=False 才能正常顯示中文)
-            with open(filepath, 'w', encoding='utf-8') as f:
-                json.dump(data, f, ensure_ascii=False, indent=2)
-                
-            print(f"✅ 已儲存至硬碟: {filepath.name}")
+            with filepath.open('w', encoding='utf-8') as f:
+                json.dump(data, f, ensure_ascii=False, indent=2)    
 
 if __name__ == "__main__":
     K = "資料工程師"

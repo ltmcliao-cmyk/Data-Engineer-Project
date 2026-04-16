@@ -5,6 +5,7 @@ from pathlib import Path
 from datetime import datetime
 from typing import List, Dict, Any, Optional
 from pydantic import BaseModel, Field
+from configs.paths import ProjectPaths
 
 # -----------------------------
 # 1️⃣ Schema (針對 BigQuery 優化)
@@ -33,11 +34,11 @@ class JobCleaner:
     silver_jsonl = JobCleaner()
     silver_jsonl.run(target_date = DATE)
     """
-    def __init__(self, data_root: str = "data"):
-        # 這裡用 resolve().parent.parent 是為了確保從 crawler/ 執行也能跳回根目錄
-        self.root = Path(__file__).resolve().parent.parent / data_root
-        self.raw_base = self.root / "raw"
-        self.silver_base = self.root / "silver"
+    def __init__(self, paths_config: ProjectPaths):
+        
+        self.root = paths_config.BASE
+        self.raw_base = paths_config.RAW
+        self.silver_base = paths_config.SILVER
 
         logging.basicConfig(level=logging.INFO, format='%(levelname)s: %(message)s')
         self.logger = logging.getLogger(__name__)
@@ -120,41 +121,45 @@ class JobCleaner:
             return None
 
     def run(self, target_date: str = None):
-        target_dir = self.raw_base / target_date if target_date else self._get_latest_date_dir()
-        date_str = target_dir.name
+            target_dir = self.raw_base / target_date if target_date else self._get_latest_date_dir()
+            date_str = target_dir.name
 
-        # 輸出到 2_silver/日期/日期.jsonl
-        output_dir = self.silver_base / date_str
-        output_dir.mkdir(parents=True, exist_ok=True)
-        output_path = output_dir / f"{date_str}_cleaned.jsonl"
+            # 輸出到 2_silver/日期/日期.jsonl
+            output_dir = self.silver_base / date_str
+            # ⚠️ cloudpathlib 的 mkdir 在 GCS 上是安全操作（雖然 GCS 沒有真正的資料夾）
+            output_dir.mkdir(parents=True, exist_ok=True)
+            output_path = output_dir / f"{date_str}_cleaned.jsonl"
 
-        seen_ids = set()
-        count = 0
+            seen_ids = set()
+            count = 0
 
-        # 用 'w' 模式開啟，確保每次跑都是產出全新的當日乾淨資料
-        with open(output_path, "w", encoding="utf-8") as f_out:
-            for json_file in target_dir.glob("*.json"):
-                try:
-                    with open(json_file, "r", encoding="utf-8") as f_in:
-                        raw_data = json.load(f_in)
-                except Exception as e:
-                    self.logger.error(f"❌ 讀取檔案失敗 {json_file.name}: {e}")
-                    continue
-
-                jobs = self.extract_jobs(raw_data)
-
-                for job in jobs:
-                    jid = job.get("jobNo")
-                    if not jid or jid in seen_ids:
+            # 🔥 修改點 1：使用 output_path.open 而不是 open(output_path)
+            with output_path.open("w", encoding="utf-8") as f_out:
+                # 💡 cloudpathlib 支援 .glob()，這點非常方便
+                for json_file in target_dir.glob("*.json"):
+                    try:
+                        # 🔥 修改點 2：使用 json_file.open 而不是 open(json_file)
+                        with json_file.open("r", encoding="utf-8") as f_in:
+                            raw_data = json.load(f_in)
+                    except Exception as e:
+                        self.logger.error(f"❌ 讀取檔案失敗 {json_file.name}: {e}")
                         continue
 
-                    cleaned = self.clean_item(job)
-                    if cleaned:
-                        f_out.write(json.dumps(cleaned.model_dump(), ensure_ascii=False) + "\n")
-                        seen_ids.add(jid)
-                        count += 1
+                    jobs = self.extract_jobs(raw_data)
 
-        self.logger.info(f"✨ 清洗完畢！共處理 {count} 筆唯一職缺 → {output_path}")
+                    for job in jobs:
+                        jid = job.get("jobNo")
+                        if not jid or jid in seen_ids:
+                            continue
+
+                        cleaned = self.clean_item(job)
+                        if cleaned:
+                            # 這裡的寫入邏輯不變
+                            f_out.write(json.dumps(cleaned.model_dump(), ensure_ascii=False) + "\n")
+                            seen_ids.add(jid)
+                            count += 1
+
+            self.logger.info(f"✨ 清洗完畢！共處理 {count} 筆唯一職缺 → {output_path}")
 
 if __name__ == "__main__":
     cleaner = JobCleaner()
