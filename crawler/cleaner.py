@@ -58,9 +58,9 @@ class JobCleaner:
             try:
                 if val is None:
                     return None
-                
                 val = int(val)
-            
+                if val <= 10000:
+                    return None
                 if val <= 0:
                     return None
                 if val == 9999999: 
