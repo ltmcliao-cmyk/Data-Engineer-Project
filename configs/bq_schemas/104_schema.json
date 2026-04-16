@@ -1,0 +1,74 @@
+[
+  {
+    "name": "job_id",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "職缺唯一識別碼"
+  },
+  {
+    "name": "job_title",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "職稱"
+  },
+  {
+    "name": "company_name",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "公司名稱"
+  },
+  {
+    "name": "location",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "工作地點"
+  },
+  {
+    "name": "salary_low",
+    "type": "INTEGER",
+    "mode": "NULLABLE",
+    "description": "薪資下限"
+  },
+  {
+    "name": "salary_high",
+    "type": "INTEGER",
+    "mode": "NULLABLE",
+    "description": "薪資上限"
+  },
+  {
+    "name": "appear_date",
+    "type": "DATE",
+    "mode": "NULLABLE",
+    "description": "職缺發布日期"
+  },
+  {
+    "name": "job_url",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "104 職缺連結"
+  },
+  {
+    "name": "description",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "工作內容描述"
+  },
+  {
+    "name": "required_skills",
+    "type": "STRING",
+    "mode": "REPEATED",
+    "description": "必備技能清單 (陣列)"
+  },
+  {
+    "name": "related_majors",
+    "type": "STRING",
+    "mode": "REPEATED",
+    "description": "相關科系 (陣列)"
+  },
+  {
+    "name": "scraped_at",
+    "type": "TIMESTAMP",
+    "mode": "NULLABLE",
+    "description": "資料爬取時間"
+  }
+]
