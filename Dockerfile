@@ -26,11 +26,13 @@ RUN uv run playwright install chromium
 # 6. 安全與權限設定
 # 注意：瀏覽器路徑也需要權限
 RUN useradd -m appuser && \
-    chown -R appuser:appuser /app
+    mkdir -p /tmp/uv_cache && \
+    chown -R appuser:appuser /app /tmp/uv_cache
+    
 USER appuser
 
 # 7. 複製程式碼
 COPY --chown=appuser:appuser . .
 
 # 8. 執行 (使用 uv run 確保環境正確)
-CMD ["uv", "run", "--no-sync", "main.py"]
+CMD ["uv","run""main.py"]
