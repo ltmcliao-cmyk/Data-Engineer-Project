@@ -6,7 +6,7 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
     # 這是關鍵：直接指定瀏覽器安裝位置
     PLAYWRIGHT_BROWSERS_PATH=/app/pw-browsers \
-    UV_CACHE_DIR=/root/.cache/uv
+    UV_CACHE_DIR=/tmp/uv_cache
 
 # 3. 安裝 uv
 COPY --from=ghcr.io/astral-sh/uv:latest /uv /uvx /bin/
