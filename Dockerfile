@@ -28,11 +28,11 @@ RUN uv run playwright install chromium
 RUN useradd -m appuser && \
     mkdir -p /tmp/uv_cache && \
     chown -R appuser:appuser /app /tmp/uv_cache
-    
+
 USER appuser
 
 # 7. 複製程式碼
 COPY --chown=appuser:appuser . .
 
 # 8. 執行 (使用 uv run 確保環境正確)
-CMD ["uv","run""main.py"]
+CMD ["uv", "run", "--no-sync", "main.py"]
