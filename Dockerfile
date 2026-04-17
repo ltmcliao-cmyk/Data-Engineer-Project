@@ -1,36 +1,36 @@
-# Use Python 3.11 slim image as base
-FROM python:3.11-slim
+# 1. 使用官方 Playwright Python 鏡像
+FROM mcr.microsoft.com/playwright/python:v1.45.0-jammy
 
-# Set working directory
+# 2. 設定環境變數
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    # 這是關鍵：直接指定瀏覽器安裝位置
+    PLAYWRIGHT_BROWSERS_PATH=/app/pw-browsers \
+    UV_CACHE_DIR=/root/.cache/uv
+
+# 3. 安裝 uv
+COPY --from=ghcr.io/astral-sh/uv:latest /uv /uvx /bin/
+
 WORKDIR /app
 
-# Install system dependencies for playwright and other libraries
-RUN apt-get update && apt-get install -y \
-    curl \
-    wget \
-    gnupg \
-    unzip \
-    git \
-    gcc \
-    g++ \
-    && rm -rf /var/lib/apt/lists/*
+# 4. 安裝依賴 (利用 Cache Mount)
+COPY pyproject.toml uv.lock ./
+RUN --mount=type=cache,target=/root/.cache/uv \
+    uv sync --frozen --no-install-project --no-dev
 
-# Install uv for fast Python dependency management
-RUN curl -LsSf https://astral.sh/uv/install.sh | sh
-ENV PATH="/root/.local/bin:$PATH"
+# 5. 安裝瀏覽器
+# 因為設定了 PLAYWRIGHT_BROWSERS_PATH，它會直接裝到 /app/pw-browsers
+# 不需要手動 mv，且官方 Image 已有 deps，所以只要 install chromium
+RUN uv run playwright install chromium
 
-# Copy project files
-COPY . .
+# 6. 安全與權限設定
+# 注意：瀏覽器路徑也需要權限
+RUN useradd -m appuser && \
+    chown -R appuser:appuser /app
+USER appuser
 
-# Install Python dependencies using uv
-RUN uv sync --frozen --no-dev
+# 7. 複製程式碼
+COPY --chown=appuser:appuser . .
 
-# Install playwright browsers
-RUN uv run playwright install chromium --with-deps
-
-# Set environment variables for Python
-ENV PYTHONPATH=/app
-ENV PYTHONUNBUFFERED=1
-
-# Run the application
-CMD ["uv", "run", "python", "main.py"]
+# 8. 執行 (使用 uv run 確保環境正確)
+CMD ["uv", "run", "main.py"]
