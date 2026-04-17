@@ -1,0 +1,10 @@
+.gcloudignore
+.git
+.gitignore
+node_modules
+.venv
+venv
+__pycache__
+pw-browsers/
+*.json  
+data/
