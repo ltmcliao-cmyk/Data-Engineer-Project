@@ -5,34 +5,30 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
     PLAYWRIGHT_BROWSERS_PATH=/app/pw-browsers \
     UV_LINK_MODE=copy \
     UV_PROJECT_ENVIRONMENT=/app/.venv \
-    UV_CACHE_DIR=/home/appuser/.cache/uv
+    UV_CACHE_DIR=/home/pwuser/.cache/uv
 
 COPY --from=ghcr.io/astral-sh/uv:latest /uv /uvx /bin/
 
 WORKDIR /app
 
-# 🔥 明確指定 uid（避免不同環境出事）
-RUN useradd -u 1000 -m appuser
+# 🔥 確保權限 + cache 目錄存在
+RUN mkdir -p /home/pwuser/.cache/uv /app && \
+    chown -R pwuser:pwuser /home/pwuser /app
 
-# 建立 cache + app 權限
-RUN mkdir -p /home/appuser/.cache/uv /app && \
-    chown -R appuser:appuser /home/appuser /app
+USER pwuser
 
-USER appuser
+# 🔥 修正 typo
+COPY --chown=pwuser:pwuser pyproject.toml uv.lock ./
 
-# 複製依賴檔
-COPY --chown=appuser:appuser pyproject.toml uv.lock ./
-
-# 🔥 關鍵：cache mount 要帶 uid/gid
-RUN --mount=type=cache,target=/home/appuser/.cache/uv,uid=1000,gid=1000 \
+# 🔥 cache mount 正確權限
+RUN --mount=type=cache,target=/home/pwuser/.cache/uv,uid=1000,gid=1000 \
     uv sync --frozen --no-install-project --no-dev
 
-# 安裝瀏覽器（同樣吃 cache，比較快）
-RUN --mount=type=cache,target=/home/appuser/.cache/uv,uid=1000,gid=1000 \
+# 安裝瀏覽器
+RUN --mount=type=cache,target=/home/pwuser/.cache/uv,uid=1000,gid=1000 \
     uv run playwright install chromium
 
-# 複製程式碼
-COPY --chown=appuser:appuser . .
+# 複製程式
+COPY --chown=pwuser:pwuser . .
 
-# 啟動
 CMD ["/app/.venv/bin/python", "main.py"]
