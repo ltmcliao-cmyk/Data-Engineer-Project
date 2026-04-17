@@ -33,4 +33,4 @@ USER appuser
 COPY --chown=appuser:appuser . .
 
 # 8. 執行 (使用 uv run 確保環境正確)
-CMD ["uv", "run", "main.py"]
+CMD ["uv", "run", "--no-sync", "main.py"]
