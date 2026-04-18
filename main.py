@@ -35,7 +35,7 @@ paths = ProjectPaths(use_gcs= True, bucket_name= "luto-104project-2026")
 # collector.py
 bronze_json_by_page = JobCollector(keyword= K, search_url= U, paths_config= paths)
 asyncio.run(bronze_json_by_page.intercept_auth_headers())
-bronze_json_by_page.fetch_all(max_pages = 4, order = 16) 
+bronze_json_by_page.fetch_all(max_pages = 10, order = 16) 
 
 # cleaner.py
 silver_jsonl = JobCleaner(paths_config= paths)
