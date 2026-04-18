@@ -89,7 +89,8 @@ class JobCollector:
             "order": order,
             "page": page,
             "pagesize": 20,
-            "searchJobs": 1
+            "searchJobs": 1,
+            "isnew":0
         }
 
         res = requests.get(
