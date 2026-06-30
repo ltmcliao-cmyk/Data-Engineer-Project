@@ -1,4 +1,5 @@
 import asyncio
+import os
 from src.collector import JobCollector
 from src.cleaner import CleanedJob, JobCleaner
 from src.filter import DataEngineerFilter
@@ -30,7 +31,13 @@ stream data
 K = "資料工程師" 
 U = "https://www.104.com.tw/" 
 
-paths = ProjectPaths(use_gcs= True, bucket_name= "luto-104project-2026")
+USE_GCS = os.getenv("USE_GCS", "false").lower() in {"1", "true", "yes"}
+GCS_BUCKET_NAME = os.getenv("GCS_BUCKET_NAME")
+
+if USE_GCS and not GCS_BUCKET_NAME:
+    raise ValueError("USE_GCS=true requires GCS_BUCKET_NAME. See .env.example.")
+
+paths = ProjectPaths(use_gcs=USE_GCS, bucket_name=GCS_BUCKET_NAME)
 
 # collector.py
 bronze_json_by_page = JobCollector(keyword= K, search_url= U, paths_config= paths)

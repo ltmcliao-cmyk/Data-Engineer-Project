@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+.env
+.env.*
+!.env.example
+*.log
+
+# Local and generated data. Keep public samples small and sanitized.
+data/
+outputs/
+tmp/
+
+# GCP credentials and local project settings.
+*-service-account*.json
+service-account*.json
+credentials*.json
+gcloud/
+.config/gcloud/
+
+# Editor and OS files.
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

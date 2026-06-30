@@ -1,0 +1,27 @@
+# Sanitized example configuration for documentation.
+# Copy this shape for your own local or cloud notes, but do not commit real
+# project IDs, service account emails, bucket names, or credential paths.
+
+project:
+  keyword: "資料工程師"
+  search_url: "https://www.104.com.tw/"
+  max_pages: 10
+  search_order: 16
+
+storage:
+  mode: "local" # local or gcs
+  local_base: "./data"
+  gcs_bucket: "your-sanitized-bucket-name"
+
+gcp:
+  project_id: "your-gcp-project-id"
+  region: "asia-east1"
+  artifact_registry_repo: "your-artifact-registry-repo"
+  cloud_run_job: "your-cloud-run-job"
+  cloud_scheduler_job: "your-cloud-scheduler-job"
+  service_account: "your-service-account@your-project.iam.gserviceaccount.com"
+
+outputs:
+  raw: "data/raw"
+  silver: "data/silver"
+  gold: "data/gold"

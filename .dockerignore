@@ -2,7 +2,14 @@
 __pycache__
 .git
 .gitignore
+.env
+.env.*
 .cache
 node_modules
 *.log
 data/
+outputs/
+tmp/
+*-service-account*.json
+service-account*.json
+credentials*.json
