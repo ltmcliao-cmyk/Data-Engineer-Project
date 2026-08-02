@@ -84,6 +84,7 @@ Cloud deployment documentation:
 
 - [Cloud architecture](docs/cloud-architecture.md)
 - [Deployment notes](docs/deployment-notes.md)
+- [Crawler failure analysis](docs/crawler-failure-analysis.md)
 - [Development log](docs/development-log.md)
 - [Portfolio guide](docs/portfolio-guide.md)
 - [Sanitized config example](configs/example.yaml)
